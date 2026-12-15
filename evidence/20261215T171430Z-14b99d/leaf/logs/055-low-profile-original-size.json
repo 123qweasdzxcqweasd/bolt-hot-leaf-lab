@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/leaf/low-profile/original"
+  ],
+  "returncode": 0,
+  "seconds": 0.001766856999893207
+}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/usr/bin/readelf",
+    "-W",
+    "-S",
+    "/results/20261215T171430Z-14b99d/leaf/leaf128/original"
+  ],
+  "returncode": 0,
+  "seconds": 0.0013430369999696268
+}

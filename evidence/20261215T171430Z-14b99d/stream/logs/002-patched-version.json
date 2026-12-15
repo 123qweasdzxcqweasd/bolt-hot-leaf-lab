@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/opt/bolt/bin/llvm-bolt",
+    "--version"
+  ],
+  "returncode": 0,
+  "seconds": 0.003285501999926055
+}

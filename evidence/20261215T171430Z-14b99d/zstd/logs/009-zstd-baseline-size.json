@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/zstd/zstd/baseline"
+  ],
+  "returncode": 0,
+  "seconds": 0.0015470529997401172
+}

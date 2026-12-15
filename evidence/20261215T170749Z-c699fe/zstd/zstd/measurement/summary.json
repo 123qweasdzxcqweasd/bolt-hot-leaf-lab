@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "metadata": {
+    "rounds": 15,
+    "warmups": 2,
+    "random_seed": 20261117,
+    "cpu": 0,
+    "binary_files": {
+      "original": {
+        "path": "/results/20261215T170749Z-c699fe/zstd/zstd/original",
+        "sha256": "810491ac4cfeed7e5b073f25ffa456783e5dcb852ac4c4c0a4ba954135f4ecb4",
+        "file_bytes": 12958384
+      },
+      "baseline": {
+        "path": "/results/20261215T170749Z-c699fe/zstd/zstd/baseline",
+        "sha256": "968e46c3a849254d175a3e3408e685a28a97cb61f12ed53277e4ad376df81ab9",
+        "file_bytes": 6427984
+      },
+      "patched-off": {
+        "path": "/results/20261215T170749Z-c699fe/zstd/zstd/patched-off",
+        "sha256": "c14f840c0054a8c03f89f4eedc3f1df5789071e02246c6039e5926eadc5d5eed",
+        "file_bytes": 6427984
+      },
+      "patched-on": {
+        "path": "/results/20261215T170749Z-c699fe/zstd/zstd/patched-on",
+        "sha256": "abf7578bb9ddb6cc6bda8a1ebcdf497c23987e770b21c523dbb1bcb15dc5c1c3",
+        "file_bytes": 6428000
+      },
+      "global-align16": {
+        "path": "/results/20261215T170749Z-c699fe/zstd/zstd/global-align16",
+        "sha256": "7fae40377074df8d3fd61c9b4fbd5bfa8788db062a235c66cd73e383787d876e",
+        "file_bytes": 6428016
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "zstd-generated-corpus",
+      "role": "real-application-generated-input",
+      "correctness": "passed",
+      "timed": true,
+      "variants": {
+        "original": {
+          "median_seconds": 0.131818476,
+          "min_seconds": 0.1269751,
+          "max_seconds": 0.169736479,
+          "coefficient_of_variation": 0.10101804291182664,
+          "speedup_median_paired_ratio": 1.038617492721014,
+          "speedup_bootstrap_95_ci": [
+            1.008777652743582,
+            1.118337823755119
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "baseline": {
+          "median_seconds": 0.137300163,
+          "min_seconds": 0.125151417,
+          "max_seconds": 0.187175533,
+          "coefficient_of_variation": 0.11537407056886799,
+          "speedup_median_paired_ratio": 1.0,
+          "speedup_bootstrap_95_ci": [
+            1.0,
+            1.0
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-off": {
+          "median_seconds": 0.133925362,
+          "min_seconds": 0.126679352,
+          "max_seconds": 0.197431803,
+          "coefficient_of_variation": 0.13149692758860443,
+          "speedup_median_paired_ratio": 1.005682874316218,
+          "speedup_bootstrap_95_ci": [
+            0.9445213512111789,
+            1.0610981515209346
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-on": {
+          "median_seconds": 0.134925532,
+          "min_seconds": 0.123940441,
+          "max_seconds": 0.204044506,
+          "coefficient_of_variation": 0.1397310324297279,
+          "speedup_median_paired_ratio": 1.0055742287356852,
+          "speedup_bootstrap_95_ci": [
+            0.9477022066564454,
+            1.072962687729669
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "global-align16": {
+          "median_seconds": 0.133541093,
+          "min_seconds": 0.124445915,
+          "max_seconds": 0.194512242,
+          "coefficient_of_variation": 0.161654850537722,
+          "speedup_median_paired_ratio": 1.008576760712899,
+          "speedup_bootstrap_95_ci": [
+            0.8519076266241636,
+            1.0629248874012276
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        }
+      }
+    }
+  ],
+  "interpretation": "Speedup > 1 means faster than timing_reference. This is not proof of universal non-regression. PMU counters are not measured by this script."
+}

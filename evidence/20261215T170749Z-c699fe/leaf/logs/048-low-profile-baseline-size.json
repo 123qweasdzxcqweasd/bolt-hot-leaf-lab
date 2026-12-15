@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T170749Z-c699fe/leaf/low-profile/baseline"
+  ],
+  "returncode": 0,
+  "seconds": 0.0015858910001043114
+}

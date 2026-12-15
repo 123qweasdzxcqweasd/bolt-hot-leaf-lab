@@ -1,0 +1,49 @@
+{
+  "reference": "original",
+  "timing_reference": "baseline",
+  "variants": [
+    {
+      "name": "original",
+      "command": [
+        "/results/20261215T170749Z-c699fe/zstd/zstd/original"
+      ]
+    },
+    {
+      "name": "baseline",
+      "command": [
+        "/results/20261215T170749Z-c699fe/zstd/zstd/baseline"
+      ]
+    },
+    {
+      "name": "patched-off",
+      "command": [
+        "/results/20261215T170749Z-c699fe/zstd/zstd/patched-off"
+      ]
+    },
+    {
+      "name": "patched-on",
+      "command": [
+        "/results/20261215T170749Z-c699fe/zstd/zstd/patched-on"
+      ]
+    },
+    {
+      "name": "global-align16",
+      "command": [
+        "/results/20261215T170749Z-c699fe/zstd/zstd/global-align16"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "zstd-generated-corpus",
+      "args": [
+        "-q",
+        "-5",
+        "-c",
+        "/project/build/zstd/evaluation.bin"
+      ],
+      "role": "real-application-generated-input"
+    }
+  ],
+  "timeout_seconds": 120
+}

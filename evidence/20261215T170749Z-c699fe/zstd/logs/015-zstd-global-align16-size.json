@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T170749Z-c699fe/zstd/zstd/global-align16"
+  ],
+  "returncode": 0,
+  "seconds": 0.001555406000079529
+}

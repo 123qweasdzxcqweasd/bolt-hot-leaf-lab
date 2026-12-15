@@ -1,0 +1,1515 @@
+{
+  "original": {
+    "allocated_image": {
+      "entry": 4222848,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "67098b0bd64a1f8fdb6594ba06e1fb1fd39e5d20334df6e6957967935b509beb"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195176,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "30c3faf394debc3dbbe34a881515d576940a929668580e412544ba93a0e0d1ba"
+        },
+        ".note.ABI-tag": {
+          "address": 4195212,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195248,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "936410e2857432ef790da05a051d18a06e037466aff91d45d63865cd294d3a1b"
+        },
+        ".dynsym": {
+          "address": 4195296,
+          "bytes": 2184,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "853434a4912267e68d47f3025fa59b769414e73418c2eaf009371ef1b1d60aa0"
+        },
+        ".dynstr": {
+          "address": 4197480,
+          "bytes": 957,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "4e645c59e04596571f25c75716b3628e83923a3014993e612545a8482e227c00"
+        },
+        ".gnu.version": {
+          "address": 4198438,
+          "bytes": 182,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "00640d39f887fcbb1eea7741a707e03e5700eb0942d4d02effb89690cdf7f72d"
+        },
+        ".gnu.version_r": {
+          "address": 4198624,
+          "bytes": 192,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "df3b2ab3053140040d6cf11d906732aff2a3601fdb12d8ccd7061cde944baedf"
+        },
+        ".rela.dyn": {
+          "address": 4198816,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "fe812f6ede71c193d32a78d55e8e81cd477fddb07f19134a148fe152ad910ec6"
+        },
+        ".rela.plt": {
+          "address": 4198936,
+          "bytes": 2040,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "42edd55770dfdcf6390064673ee2f1de25527fb45018e3ea2981f1b8df46313c"
+        },
+        ".init": {
+          "address": 4202496,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "f24312ef512ed1490e49829f84969dc3d4f0cf8f248ce795caa7b629c49e9c2c"
+        },
+        ".plt": {
+          "address": 4202528,
+          "bytes": 1376,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b378c5588e65d245a7932fb1113c49482e61dbb1495e1acd19e4ea4695ee50c8"
+        },
+        ".plt.sec": {
+          "address": 4203904,
+          "bytes": 1360,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "40ef63da88653278059c9737b56525ee4cc5c8e22c7fe1932b661b835feb4aff"
+        },
+        ".text": {
+          "address": 4205312,
+          "bytes": 908353,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "2d1195465a48e6498d80e201c3bb62eb3e2264beb42a8a358ccc3ec16970b5d3"
+        },
+        ".fini": {
+          "address": 5113668,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 5115904,
+          "bytes": 59216,
+          "flags": 2,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "2320389bd6b074b4f537c64fd614d8bfe0f8b6afe9ef2f77cd5ce409504835b8"
+        },
+        ".eh_frame_hdr": {
+          "address": 5175120,
+          "bytes": 6540,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "7a0ceeeac22d604926d6f70faf8685d75f12892e2ff6f643a8c7e3d72499edd6"
+        },
+        ".eh_frame": {
+          "address": 5181664,
+          "bytes": 48520,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e7779fd78cff7414c2c6fa8859640e02db467acfa39f6b55b970faba4f577952"
+        },
+        ".init_array": {
+          "address": 5234168,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "fa0d5cbe5880d7445a73bc4145b4ba3f50abbf9d408e7356abbefbcc5f35fe75"
+        },
+        ".fini_array": {
+          "address": 5234176,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "3136fcd212f801c1326eed6d54553845e0d8f286bd18d681f54cffba33a02dc0"
+        },
+        ".dynamic": {
+          "address": 5234184,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "3027224f406e0140af2ab269d4d77a233b5c8698284c2491d9c3cd0c4d72b5c9"
+        },
+        ".got": {
+          "address": 5234648,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 5234664,
+          "bytes": 704,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "18be8a91cf374a39c159bea17b0b29d7223b13ccbbe04da027461cb2a86ed2e4"
+        },
+        ".data": {
+          "address": 5235392,
+          "bytes": 3208,
+          "flags": 3,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "b653f792670f8d7ddb75d9d8b7e6e0839d8908dfb6b9852c4cefccc3b5ecbc67"
+        },
+        ".tm_clone_table": {
+          "address": 5238600,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 5238624,
+          "bytes": 2936,
+          "flags": 3,
+          "alignment": 32,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          6672,
+          6672,
+          4096
+        ],
+        [
+          1,
+          5,
+          8192,
+          4202496,
+          4202496,
+          911185,
+          911185,
+          4096
+        ],
+        [
+          1,
+          4,
+          921600,
+          5115904,
+          5115904,
+          114280,
+          114280,
+          4096
+        ],
+        [
+          1,
+          6,
+          1039864,
+          5234168,
+          5234168,
+          4432,
+          7392,
+          4096
+        ]
+      ]
+    },
+    "executable_section_bytes": 911129,
+    "leaf_count": 0,
+    "leaf_span_bytes": 0,
+    "leaves": {}
+  },
+  "baseline": {
+    "allocated_image": {
+      "entry": 8408640,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "67098b0bd64a1f8fdb6594ba06e1fb1fd39e5d20334df6e6957967935b509beb"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195176,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "2066e99b360271b49be7be9670be50cc2f061ebafe260acc424dc6563b373fd5"
+        },
+        ".note.ABI-tag": {
+          "address": 4195212,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195248,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "936410e2857432ef790da05a051d18a06e037466aff91d45d63865cd294d3a1b"
+        },
+        ".dynsym": {
+          "address": 4195296,
+          "bytes": 2184,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "500218cdbacc91b322e240d16a605f7b05d873018f2a7c3ee821ac121a1de8c1"
+        },
+        ".dynstr": {
+          "address": 4197480,
+          "bytes": 957,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "4e645c59e04596571f25c75716b3628e83923a3014993e612545a8482e227c00"
+        },
+        ".gnu.version": {
+          "address": 4198438,
+          "bytes": 182,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "00640d39f887fcbb1eea7741a707e03e5700eb0942d4d02effb89690cdf7f72d"
+        },
+        ".gnu.version_r": {
+          "address": 4198624,
+          "bytes": 192,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "df3b2ab3053140040d6cf11d906732aff2a3601fdb12d8ccd7061cde944baedf"
+        },
+        ".rela.dyn": {
+          "address": 4198816,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "fe812f6ede71c193d32a78d55e8e81cd477fddb07f19134a148fe152ad910ec6"
+        },
+        ".rela.plt": {
+          "address": 4198936,
+          "bytes": 2040,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "42edd55770dfdcf6390064673ee2f1de25527fb45018e3ea2981f1b8df46313c"
+        },
+        ".init": {
+          "address": 4202496,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "f24312ef512ed1490e49829f84969dc3d4f0cf8f248ce795caa7b629c49e9c2c"
+        },
+        ".plt": {
+          "address": 4202528,
+          "bytes": 1376,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b378c5588e65d245a7932fb1113c49482e61dbb1495e1acd19e4ea4695ee50c8"
+        },
+        ".plt.sec": {
+          "address": 4203904,
+          "bytes": 1360,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "40ef63da88653278059c9737b56525ee4cc5c8e22c7fe1932b661b835feb4aff"
+        },
+        ".bolt.org.text": {
+          "address": 4205312,
+          "bytes": 908353,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "62f0ad4580d172d7959b74df6098b2d02c1c8948775855cf77572abb16939610"
+        },
+        ".fini": {
+          "address": 5113668,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 5115904,
+          "bytes": 59216,
+          "flags": 2,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "f3be1b2883a898bd17103471600ff300ba1ef43602caee296c7d79c74d99f675"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 5175120,
+          "bytes": 6540,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "7a0ceeeac22d604926d6f70faf8685d75f12892e2ff6f643a8c7e3d72499edd6"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 5181664,
+          "bytes": 48520,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e7779fd78cff7414c2c6fa8859640e02db467acfa39f6b55b970faba4f577952"
+        },
+        ".init_array": {
+          "address": 5234168,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "1da1339136bfd5b1d6243f7828bed3d2265a520b73417ee8caa03e4356b00cfc"
+        },
+        ".fini_array": {
+          "address": 5234176,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "523b963e2e6280fb0302ade70cbe2bde357d202e597f2c87aefadda03e911406"
+        },
+        ".dynamic": {
+          "address": 5234184,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "8cdd85399f1a029362d13924b82f1b3403958f3bc88fcad31d68f4416d2f66c8"
+        },
+        ".got": {
+          "address": 5234648,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 5234664,
+          "bytes": 704,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "18be8a91cf374a39c159bea17b0b29d7223b13ccbbe04da027461cb2a86ed2e4"
+        },
+        ".data": {
+          "address": 5235392,
+          "bytes": 3208,
+          "flags": 3,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "b653f792670f8d7ddb75d9d8b7e6e0839d8908dfb6b9852c4cefccc3b5ecbc67"
+        },
+        ".tm_clone_table": {
+          "address": 5238600,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 5238624,
+          "bytes": 2936,
+          "flags": 3,
+          "alignment": 32,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 46039,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "3270c1d2fb69f2e8d4847f5e7e06fe93203ea145cf3d392c9b2085d0e95609cd"
+        },
+        ".text.cold": {
+          "address": 8434688,
+          "bytes": 60826,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "55527c4377a8b0b6d811616163278fe663e243f095d3088438a86c89fa1ef492"
+        },
+        ".eh_frame_hdr": {
+          "address": 10546888,
+          "bytes": 8804,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "aca416b6f097e52d5099a040eda316296ddcf355bbd04d7eead1ee13716e6719"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 61128,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "da306fa18561762625162cdcd819efc733eb5183b621af57f0943ac2fd794fbe"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          6672,
+          6672,
+          4096
+        ],
+        [
+          1,
+          5,
+          8192,
+          4202496,
+          4202496,
+          911185,
+          911185,
+          4096
+        ],
+        [
+          1,
+          4,
+          921600,
+          5115904,
+          5115904,
+          114280,
+          114280,
+          4096
+        ],
+        [
+          1,
+          6,
+          1039864,
+          5234168,
+          5234168,
+          4432,
+          7392,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4264236,
+          4264236,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 1017994,
+    "leaf_count": 0,
+    "leaf_span_bytes": 0,
+    "leaves": {}
+  },
+  "patched-off": {
+    "allocated_image": {
+      "entry": 8408640,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "67098b0bd64a1f8fdb6594ba06e1fb1fd39e5d20334df6e6957967935b509beb"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195176,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "2066e99b360271b49be7be9670be50cc2f061ebafe260acc424dc6563b373fd5"
+        },
+        ".note.ABI-tag": {
+          "address": 4195212,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195248,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "936410e2857432ef790da05a051d18a06e037466aff91d45d63865cd294d3a1b"
+        },
+        ".dynsym": {
+          "address": 4195296,
+          "bytes": 2184,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "500218cdbacc91b322e240d16a605f7b05d873018f2a7c3ee821ac121a1de8c1"
+        },
+        ".dynstr": {
+          "address": 4197480,
+          "bytes": 957,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "4e645c59e04596571f25c75716b3628e83923a3014993e612545a8482e227c00"
+        },
+        ".gnu.version": {
+          "address": 4198438,
+          "bytes": 182,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "00640d39f887fcbb1eea7741a707e03e5700eb0942d4d02effb89690cdf7f72d"
+        },
+        ".gnu.version_r": {
+          "address": 4198624,
+          "bytes": 192,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "df3b2ab3053140040d6cf11d906732aff2a3601fdb12d8ccd7061cde944baedf"
+        },
+        ".rela.dyn": {
+          "address": 4198816,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "fe812f6ede71c193d32a78d55e8e81cd477fddb07f19134a148fe152ad910ec6"
+        },
+        ".rela.plt": {
+          "address": 4198936,
+          "bytes": 2040,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "42edd55770dfdcf6390064673ee2f1de25527fb45018e3ea2981f1b8df46313c"
+        },
+        ".init": {
+          "address": 4202496,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "f24312ef512ed1490e49829f84969dc3d4f0cf8f248ce795caa7b629c49e9c2c"
+        },
+        ".plt": {
+          "address": 4202528,
+          "bytes": 1376,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b378c5588e65d245a7932fb1113c49482e61dbb1495e1acd19e4ea4695ee50c8"
+        },
+        ".plt.sec": {
+          "address": 4203904,
+          "bytes": 1360,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "40ef63da88653278059c9737b56525ee4cc5c8e22c7fe1932b661b835feb4aff"
+        },
+        ".bolt.org.text": {
+          "address": 4205312,
+          "bytes": 908353,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "62f0ad4580d172d7959b74df6098b2d02c1c8948775855cf77572abb16939610"
+        },
+        ".fini": {
+          "address": 5113668,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 5115904,
+          "bytes": 59216,
+          "flags": 2,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "f3be1b2883a898bd17103471600ff300ba1ef43602caee296c7d79c74d99f675"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 5175120,
+          "bytes": 6540,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "7a0ceeeac22d604926d6f70faf8685d75f12892e2ff6f643a8c7e3d72499edd6"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 5181664,
+          "bytes": 48520,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e7779fd78cff7414c2c6fa8859640e02db467acfa39f6b55b970faba4f577952"
+        },
+        ".init_array": {
+          "address": 5234168,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "1da1339136bfd5b1d6243f7828bed3d2265a520b73417ee8caa03e4356b00cfc"
+        },
+        ".fini_array": {
+          "address": 5234176,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "523b963e2e6280fb0302ade70cbe2bde357d202e597f2c87aefadda03e911406"
+        },
+        ".dynamic": {
+          "address": 5234184,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "8cdd85399f1a029362d13924b82f1b3403958f3bc88fcad31d68f4416d2f66c8"
+        },
+        ".got": {
+          "address": 5234648,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 5234664,
+          "bytes": 704,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "18be8a91cf374a39c159bea17b0b29d7223b13ccbbe04da027461cb2a86ed2e4"
+        },
+        ".data": {
+          "address": 5235392,
+          "bytes": 3208,
+          "flags": 3,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "b653f792670f8d7ddb75d9d8b7e6e0839d8908dfb6b9852c4cefccc3b5ecbc67"
+        },
+        ".tm_clone_table": {
+          "address": 5238600,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 5238624,
+          "bytes": 2936,
+          "flags": 3,
+          "alignment": 32,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 46039,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "3270c1d2fb69f2e8d4847f5e7e06fe93203ea145cf3d392c9b2085d0e95609cd"
+        },
+        ".text.cold": {
+          "address": 8434688,
+          "bytes": 60826,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "55527c4377a8b0b6d811616163278fe663e243f095d3088438a86c89fa1ef492"
+        },
+        ".eh_frame_hdr": {
+          "address": 10546888,
+          "bytes": 8804,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "aca416b6f097e52d5099a040eda316296ddcf355bbd04d7eead1ee13716e6719"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 61128,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "da306fa18561762625162cdcd819efc733eb5183b621af57f0943ac2fd794fbe"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          6672,
+          6672,
+          4096
+        ],
+        [
+          1,
+          5,
+          8192,
+          4202496,
+          4202496,
+          911185,
+          911185,
+          4096
+        ],
+        [
+          1,
+          4,
+          921600,
+          5115904,
+          5115904,
+          114280,
+          114280,
+          4096
+        ],
+        [
+          1,
+          6,
+          1039864,
+          5234168,
+          5234168,
+          4432,
+          7392,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4264236,
+          4264236,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 1017994,
+    "leaf_count": 0,
+    "leaf_span_bytes": 0,
+    "leaves": {}
+  },
+  "patched-on": {
+    "allocated_image": {
+      "entry": 8408640,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "67098b0bd64a1f8fdb6594ba06e1fb1fd39e5d20334df6e6957967935b509beb"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195176,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "2066e99b360271b49be7be9670be50cc2f061ebafe260acc424dc6563b373fd5"
+        },
+        ".note.ABI-tag": {
+          "address": 4195212,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195248,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "936410e2857432ef790da05a051d18a06e037466aff91d45d63865cd294d3a1b"
+        },
+        ".dynsym": {
+          "address": 4195296,
+          "bytes": 2184,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "500218cdbacc91b322e240d16a605f7b05d873018f2a7c3ee821ac121a1de8c1"
+        },
+        ".dynstr": {
+          "address": 4197480,
+          "bytes": 957,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "4e645c59e04596571f25c75716b3628e83923a3014993e612545a8482e227c00"
+        },
+        ".gnu.version": {
+          "address": 4198438,
+          "bytes": 182,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "00640d39f887fcbb1eea7741a707e03e5700eb0942d4d02effb89690cdf7f72d"
+        },
+        ".gnu.version_r": {
+          "address": 4198624,
+          "bytes": 192,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "df3b2ab3053140040d6cf11d906732aff2a3601fdb12d8ccd7061cde944baedf"
+        },
+        ".rela.dyn": {
+          "address": 4198816,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "fe812f6ede71c193d32a78d55e8e81cd477fddb07f19134a148fe152ad910ec6"
+        },
+        ".rela.plt": {
+          "address": 4198936,
+          "bytes": 2040,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "42edd55770dfdcf6390064673ee2f1de25527fb45018e3ea2981f1b8df46313c"
+        },
+        ".init": {
+          "address": 4202496,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "f24312ef512ed1490e49829f84969dc3d4f0cf8f248ce795caa7b629c49e9c2c"
+        },
+        ".plt": {
+          "address": 4202528,
+          "bytes": 1376,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b378c5588e65d245a7932fb1113c49482e61dbb1495e1acd19e4ea4695ee50c8"
+        },
+        ".plt.sec": {
+          "address": 4203904,
+          "bytes": 1360,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "40ef63da88653278059c9737b56525ee4cc5c8e22c7fe1932b661b835feb4aff"
+        },
+        ".bolt.org.text": {
+          "address": 4205312,
+          "bytes": 908353,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "62f0ad4580d172d7959b74df6098b2d02c1c8948775855cf77572abb16939610"
+        },
+        ".fini": {
+          "address": 5113668,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 5115904,
+          "bytes": 59216,
+          "flags": 2,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "f3be1b2883a898bd17103471600ff300ba1ef43602caee296c7d79c74d99f675"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 5175120,
+          "bytes": 6540,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "7a0ceeeac22d604926d6f70faf8685d75f12892e2ff6f643a8c7e3d72499edd6"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 5181664,
+          "bytes": 48520,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e7779fd78cff7414c2c6fa8859640e02db467acfa39f6b55b970faba4f577952"
+        },
+        ".init_array": {
+          "address": 5234168,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "1da1339136bfd5b1d6243f7828bed3d2265a520b73417ee8caa03e4356b00cfc"
+        },
+        ".fini_array": {
+          "address": 5234176,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "523b963e2e6280fb0302ade70cbe2bde357d202e597f2c87aefadda03e911406"
+        },
+        ".dynamic": {
+          "address": 5234184,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "8cdd85399f1a029362d13924b82f1b3403958f3bc88fcad31d68f4416d2f66c8"
+        },
+        ".got": {
+          "address": 5234648,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 5234664,
+          "bytes": 704,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "18be8a91cf374a39c159bea17b0b29d7223b13ccbbe04da027461cb2a86ed2e4"
+        },
+        ".data": {
+          "address": 5235392,
+          "bytes": 3208,
+          "flags": 3,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "b653f792670f8d7ddb75d9d8b7e6e0839d8908dfb6b9852c4cefccc3b5ecbc67"
+        },
+        ".tm_clone_table": {
+          "address": 5238600,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 5238624,
+          "bytes": 2936,
+          "flags": 3,
+          "alignment": 32,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 46039,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "3270c1d2fb69f2e8d4847f5e7e06fe93203ea145cf3d392c9b2085d0e95609cd"
+        },
+        ".text.cold": {
+          "address": 8434688,
+          "bytes": 60826,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "55527c4377a8b0b6d811616163278fe663e243f095d3088438a86c89fa1ef492"
+        },
+        ".eh_frame_hdr": {
+          "address": 10546888,
+          "bytes": 8804,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "aca416b6f097e52d5099a040eda316296ddcf355bbd04d7eead1ee13716e6719"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 61128,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "da306fa18561762625162cdcd819efc733eb5183b621af57f0943ac2fd794fbe"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          6672,
+          6672,
+          4096
+        ],
+        [
+          1,
+          5,
+          8192,
+          4202496,
+          4202496,
+          911185,
+          911185,
+          4096
+        ],
+        [
+          1,
+          4,
+          921600,
+          5115904,
+          5115904,
+          114280,
+          114280,
+          4096
+        ],
+        [
+          1,
+          6,
+          1039864,
+          5234168,
+          5234168,
+          4432,
+          7392,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4264236,
+          4264236,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 1017994,
+    "leaf_count": 0,
+    "leaf_span_bytes": 0,
+    "leaves": {}
+  },
+  "global-align16": {
+    "allocated_image": {
+      "entry": 8408704,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "67098b0bd64a1f8fdb6594ba06e1fb1fd39e5d20334df6e6957967935b509beb"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195176,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "2066e99b360271b49be7be9670be50cc2f061ebafe260acc424dc6563b373fd5"
+        },
+        ".note.ABI-tag": {
+          "address": 4195212,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195248,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "936410e2857432ef790da05a051d18a06e037466aff91d45d63865cd294d3a1b"
+        },
+        ".dynsym": {
+          "address": 4195296,
+          "bytes": 2184,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "500218cdbacc91b322e240d16a605f7b05d873018f2a7c3ee821ac121a1de8c1"
+        },
+        ".dynstr": {
+          "address": 4197480,
+          "bytes": 957,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "4e645c59e04596571f25c75716b3628e83923a3014993e612545a8482e227c00"
+        },
+        ".gnu.version": {
+          "address": 4198438,
+          "bytes": 182,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "00640d39f887fcbb1eea7741a707e03e5700eb0942d4d02effb89690cdf7f72d"
+        },
+        ".gnu.version_r": {
+          "address": 4198624,
+          "bytes": 192,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "df3b2ab3053140040d6cf11d906732aff2a3601fdb12d8ccd7061cde944baedf"
+        },
+        ".rela.dyn": {
+          "address": 4198816,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "fe812f6ede71c193d32a78d55e8e81cd477fddb07f19134a148fe152ad910ec6"
+        },
+        ".rela.plt": {
+          "address": 4198936,
+          "bytes": 2040,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "42edd55770dfdcf6390064673ee2f1de25527fb45018e3ea2981f1b8df46313c"
+        },
+        ".init": {
+          "address": 4202496,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "f24312ef512ed1490e49829f84969dc3d4f0cf8f248ce795caa7b629c49e9c2c"
+        },
+        ".plt": {
+          "address": 4202528,
+          "bytes": 1376,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b378c5588e65d245a7932fb1113c49482e61dbb1495e1acd19e4ea4695ee50c8"
+        },
+        ".plt.sec": {
+          "address": 4203904,
+          "bytes": 1360,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "40ef63da88653278059c9737b56525ee4cc5c8e22c7fe1932b661b835feb4aff"
+        },
+        ".bolt.org.text": {
+          "address": 4205312,
+          "bytes": 908353,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "b152bcfc4b09f2b8a94d6e9d1698593b353cd2ec8fc2303cddf2b76e4c21c1da"
+        },
+        ".fini": {
+          "address": 5113668,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 5115904,
+          "bytes": 59216,
+          "flags": 2,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "820fd3a9e2f863e20bcad872f624a773e3a6efcd405b9258d82784ceaac1e5df"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 5175120,
+          "bytes": 6540,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "7a0ceeeac22d604926d6f70faf8685d75f12892e2ff6f643a8c7e3d72499edd6"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 5181664,
+          "bytes": 48520,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e7779fd78cff7414c2c6fa8859640e02db467acfa39f6b55b970faba4f577952"
+        },
+        ".init_array": {
+          "address": 5234168,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "382a41916359400d17d905819f57061258e98175254a171c2ab38bd8633c3b8f"
+        },
+        ".fini_array": {
+          "address": 5234176,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "b4317cb6e89f697da674eb7bc23edb21dbd7067f10484f2536366b0d5b9fa941"
+        },
+        ".dynamic": {
+          "address": 5234184,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "6c90bb94cfc451d49d3cb09099a3f9cd1d4fb6d92672ab29abe152033940449d"
+        },
+        ".got": {
+          "address": 5234648,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 5234664,
+          "bytes": 704,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "18be8a91cf374a39c159bea17b0b29d7223b13ccbbe04da027461cb2a86ed2e4"
+        },
+        ".data": {
+          "address": 5235392,
+          "bytes": 3208,
+          "flags": 3,
+          "alignment": 32,
+          "type": 1,
+          "sha256": "b653f792670f8d7ddb75d9d8b7e6e0839d8908dfb6b9852c4cefccc3b5ecbc67"
+        },
+        ".tm_clone_table": {
+          "address": 5238600,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 5238624,
+          "bytes": 2936,
+          "flags": 3,
+          "alignment": 32,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 46025,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "da3df5379361cc65c46710bab5d532851c3d852d76288147e8b16604e35f4926"
+        },
+        ".text.cold": {
+          "address": 8434640,
+          "bytes": 60698,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "b932a6ee5df1fe529fae237eabdb78ba2b2ed051b42f9ca2e7c2fea286aca230"
+        },
+        ".eh_frame_hdr": {
+          "address": 10546888,
+          "bytes": 8804,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "b539f5a8f245a7ed6184e7c9405b054a072683a208aebada9d65d23c383254ac"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 61128,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "a682ee1f57b72fc639e7083de391d85d288c24cf088779b0801e2d198e7ba069"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          6672,
+          6672,
+          4096
+        ],
+        [
+          1,
+          5,
+          8192,
+          4202496,
+          4202496,
+          911185,
+          911185,
+          4096
+        ],
+        [
+          1,
+          4,
+          921600,
+          5115904,
+          5115904,
+          114280,
+          114280,
+          4096
+        ],
+        [
+          1,
+          6,
+          1039864,
+          5234168,
+          5234168,
+          4432,
+          7392,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4264236,
+          4264236,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 1017852,
+    "leaf_count": 0,
+    "leaf_span_bytes": 0,
+    "leaves": {}
+  }
+}

@@ -1,0 +1,8 @@
+[
+  "/opt/bolt/bin/llvm-bolt",
+  "/project/build/leaf/leaf560",
+  "-o",
+  "/results/20261215T171430Z-14b99d/guards/invalid",
+  "-pack-hot-leaf-functions",
+  "-pack-hot-leaf-min-run=1"
+]

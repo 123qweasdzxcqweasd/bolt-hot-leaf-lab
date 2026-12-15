@@ -1,0 +1,9 @@
+[
+  "/opt/bolt/bin/llvm-bolt",
+  "/project/build/leaf/leaf560",
+  "-o",
+  "/results/20261215T170749Z-c699fe/guards/custom-alignment-off",
+  "-no-threads",
+  "-align-functions=32",
+  "-data=/results/20261215T170749Z-c699fe/leaf/leaf560/training.fdata"
+]

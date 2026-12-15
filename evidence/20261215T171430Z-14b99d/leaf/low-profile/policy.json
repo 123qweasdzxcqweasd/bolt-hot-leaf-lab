@@ -1,0 +1,6 @@
+{
+  "expected": "identical",
+  "packed_functions": 0,
+  "allocated_images_identical": true,
+  "audit": "hot-leaf-pack groups=0 packed=0"
+}

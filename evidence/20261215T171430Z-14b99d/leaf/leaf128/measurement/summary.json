@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "metadata": {
+    "rounds": 15,
+    "warmups": 2,
+    "random_seed": 20261117,
+    "cpu": 0,
+    "binary_files": {
+      "original": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf128/original",
+        "sha256": "0fe14027429fbc0bd26647b9687069545abc47cd882c564693533b4dabdfafb4",
+        "file_bytes": 57240
+      },
+      "baseline": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf128/baseline",
+        "sha256": "8bc79d48fabd7d4239cd1d4cd851c09e315af43bb60a2a9d097790ae36929567",
+        "file_bytes": 6308800
+      },
+      "patched-off": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf128/patched-off",
+        "sha256": "05fe0c822478b225647b31c72c536e7d59dc5c4d094f89eb08c5b44c1674a6de",
+        "file_bytes": 6308784
+      },
+      "patched-on": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf128/patched-on",
+        "sha256": "1a25ca346a127148da27a3148223e5361b76bad7c627c9a9b81518941a101821",
+        "file_bytes": 6308816
+      },
+      "global-align16": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf128/global-align16",
+        "sha256": "32107b49943cd859c581d0fc6130883b8728b4f2956caf3947620b243801c141",
+        "file_bytes": 6308816
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "leaf128-eval",
+      "role": "small-working-set",
+      "correctness": "passed",
+      "timed": true,
+      "variants": {
+        "original": {
+          "median_seconds": 0.21333004,
+          "min_seconds": 0.202186986,
+          "max_seconds": 0.24765749,
+          "coefficient_of_variation": 0.056691179944331,
+          "speedup_median_paired_ratio": 0.9868480414436098,
+          "speedup_bootstrap_95_ci": [
+            0.966514852687424,
+            1.0352595727440592
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "baseline": {
+          "median_seconds": 0.212488747,
+          "min_seconds": 0.204922179,
+          "max_seconds": 0.238142699,
+          "coefficient_of_variation": 0.0505988564572635,
+          "speedup_median_paired_ratio": 1.0,
+          "speedup_bootstrap_95_ci": [
+            1.0,
+            1.0
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-off": {
+          "median_seconds": 0.215367554,
+          "min_seconds": 0.20181949,
+          "max_seconds": 0.24767547,
+          "coefficient_of_variation": 0.055712628829193006,
+          "speedup_median_paired_ratio": 0.9908150974310643,
+          "speedup_bootstrap_95_ci": [
+            0.9509026911487739,
+            1.0260125620176723
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-on": {
+          "median_seconds": 0.210240425,
+          "min_seconds": 0.202909085,
+          "max_seconds": 0.236801948,
+          "coefficient_of_variation": 0.04964052747552174,
+          "speedup_median_paired_ratio": 1.0034094923914445,
+          "speedup_bootstrap_95_ci": [
+            0.9971212026846321,
+            1.0169935681250306
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "global-align16": {
+          "median_seconds": 0.230475566,
+          "min_seconds": 0.220948392,
+          "max_seconds": 0.249009634,
+          "coefficient_of_variation": 0.0333622910175089,
+          "speedup_median_paired_ratio": 0.9234738810298683,
+          "speedup_bootstrap_95_ci": [
+            0.8918767003861808,
+            0.938115465860826
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        }
+      }
+    },
+    {
+      "case": "leaf128-tiny",
+      "correctness": "passed",
+      "timed": false
+    }
+  ],
+  "interpretation": "Speedup > 1 means faster than timing_reference. This is not proof of universal non-regression. PMU counters are not measured by this script."
+}

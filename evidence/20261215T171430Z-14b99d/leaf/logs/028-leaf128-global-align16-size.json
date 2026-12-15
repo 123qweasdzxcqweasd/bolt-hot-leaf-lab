@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/leaf/leaf128/global-align16"
+  ],
+  "returncode": 0,
+  "seconds": 0.00275531100032822
+}

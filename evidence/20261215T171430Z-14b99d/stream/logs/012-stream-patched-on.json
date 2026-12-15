@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/opt/bolt/bin/llvm-bolt",
+    "/results/20261215T171430Z-14b99d/stream/stream/original",
+    "-o",
+    "/results/20261215T171430Z-14b99d/stream/stream/patched-on",
+    "-data=/results/20261215T171430Z-14b99d/stream/stream/training.fdata",
+    "-reorder-blocks=ext-tsp",
+    "-reorder-functions=cdsort",
+    "-split-functions",
+    "-split-all-cold",
+    "-split-eh",
+    "-dyno-stats",
+    "-verify-cfg",
+    "-no-threads",
+    "--pack-hot-leaf-functions"
+  ],
+  "returncode": 0,
+  "seconds": 0.009546870000121999
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/stream/stream/patched-off"
+  ],
+  "returncode": 0,
+  "seconds": 0.001799818000108644
+}

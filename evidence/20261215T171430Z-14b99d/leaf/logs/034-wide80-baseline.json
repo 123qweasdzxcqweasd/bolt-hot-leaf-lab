@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/opt/bolt-upstream/bin/llvm-bolt",
+    "/results/20261215T171430Z-14b99d/leaf/wide80/original",
+    "-o",
+    "/results/20261215T171430Z-14b99d/leaf/wide80/baseline",
+    "-data=/results/20261215T171430Z-14b99d/leaf/wide80/training.fdata",
+    "-reorder-blocks=ext-tsp",
+    "-reorder-functions=cdsort",
+    "-split-functions",
+    "-split-all-cold",
+    "-split-eh",
+    "-dyno-stats",
+    "-verify-cfg",
+    "-no-threads"
+  ],
+  "returncode": 0,
+  "seconds": 0.013968963000479562
+}

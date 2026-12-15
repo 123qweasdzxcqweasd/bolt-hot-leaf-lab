@@ -1,0 +1,56 @@
+{
+  "reference": "original",
+  "timing_reference": "baseline",
+  "variants": [
+    {
+      "name": "original",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/low-profile/original"
+      ]
+    },
+    {
+      "name": "baseline",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/low-profile/baseline"
+      ]
+    },
+    {
+      "name": "patched-off",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/low-profile/patched-off"
+      ]
+    },
+    {
+      "name": "patched-on",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/low-profile/patched-on"
+      ]
+    },
+    {
+      "name": "global-align16",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/low-profile/global-align16"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "low-profile-eval",
+      "args": [
+        "400000",
+        "29"
+      ],
+      "role": "insufficient-training-count"
+    },
+    {
+      "name": "low-profile-tiny",
+      "args": [
+        "2",
+        "31"
+      ],
+      "timed": false,
+      "role": "correctness-only"
+    }
+  ],
+  "timeout_seconds": 120
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/stream/stream/baseline"
+  ],
+  "returncode": 0,
+  "seconds": 0.0015163830003075418
+}

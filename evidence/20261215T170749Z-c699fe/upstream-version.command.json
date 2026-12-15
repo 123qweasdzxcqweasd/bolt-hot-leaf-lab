@@ -1,0 +1,4 @@
+[
+  "/opt/bolt-upstream/bin/llvm-bolt",
+  "--version"
+]

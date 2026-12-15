@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/usr/bin/readelf",
+    "-W",
+    "-S",
+    "/results/20261215T170749Z-c699fe/stream/stream/original"
+  ],
+  "returncode": 0,
+  "seconds": 0.001512898999862955
+}

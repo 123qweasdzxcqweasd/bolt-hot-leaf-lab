@@ -1,0 +1,56 @@
+{
+  "reference": "original",
+  "timing_reference": "baseline",
+  "variants": [
+    {
+      "name": "original",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/leaf560/original"
+      ]
+    },
+    {
+      "name": "baseline",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/leaf560/baseline"
+      ]
+    },
+    {
+      "name": "patched-off",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/leaf560/patched-off"
+      ]
+    },
+    {
+      "name": "patched-on",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/leaf560/patched-on"
+      ]
+    },
+    {
+      "name": "global-align16",
+      "command": [
+        "/results/20261215T170749Z-c699fe/leaf/leaf560/global-align16"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "leaf560-eval",
+      "args": [
+        "400000",
+        "29"
+      ],
+      "role": "constructed-capacity-pressure"
+    },
+    {
+      "name": "leaf560-tiny",
+      "args": [
+        "2",
+        "31"
+      ],
+      "timed": false,
+      "role": "correctness-only"
+    }
+  ],
+  "timeout_seconds": 120
+}

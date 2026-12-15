@@ -1,0 +1,110 @@
+{
+  "leaf560": {
+    "binary": "/project/build/leaf/leaf560",
+    "train_args": [
+      "3000",
+      "17"
+    ],
+    "expected_policy": "changed",
+    "cases": [
+      {
+        "name": "leaf560-eval",
+        "args": [
+          "400000",
+          "29"
+        ],
+        "role": "constructed-capacity-pressure"
+      },
+      {
+        "name": "leaf560-tiny",
+        "args": [
+          "2",
+          "31"
+        ],
+        "timed": false,
+        "role": "correctness-only"
+      }
+    ]
+  },
+  "leaf128": {
+    "binary": "/project/build/leaf/leaf128",
+    "train_args": [
+      "3000",
+      "17"
+    ],
+    "expected_policy": "identical",
+    "cases": [
+      {
+        "name": "leaf128-eval",
+        "args": [
+          "1500000",
+          "29"
+        ],
+        "role": "small-working-set"
+      },
+      {
+        "name": "leaf128-tiny",
+        "args": [
+          "2",
+          "31"
+        ],
+        "timed": false,
+        "role": "correctness-only"
+      }
+    ]
+  },
+  "wide80": {
+    "binary": "/project/build/leaf/wide80",
+    "train_args": [
+      "3000",
+      "17"
+    ],
+    "expected_policy": "identical",
+    "cases": [
+      {
+        "name": "wide80-eval",
+        "args": [
+          "500000",
+          "29"
+        ],
+        "role": "outside-size-guard"
+      },
+      {
+        "name": "wide80-tiny",
+        "args": [
+          "2",
+          "31"
+        ],
+        "timed": false,
+        "role": "correctness-only"
+      }
+    ]
+  },
+  "low-profile": {
+    "binary": "/project/build/leaf/leaf560",
+    "train_args": [
+      "100",
+      "17"
+    ],
+    "expected_policy": "identical",
+    "cases": [
+      {
+        "name": "low-profile-eval",
+        "args": [
+          "400000",
+          "29"
+        ],
+        "role": "insufficient-training-count"
+      },
+      {
+        "name": "low-profile-tiny",
+        "args": [
+          "2",
+          "31"
+        ],
+        "timed": false,
+        "role": "correctness-only"
+      }
+    ]
+  }
+}

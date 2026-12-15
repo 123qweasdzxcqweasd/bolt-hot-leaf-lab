@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T171430Z-14b99d/stream/stream/global-align16"
+  ],
+  "returncode": 0,
+  "seconds": 0.0014569109998774366
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "metadata": {
+    "rounds": 15,
+    "warmups": 2,
+    "random_seed": 20261117,
+    "cpu": 0,
+    "binary_files": {
+      "original": {
+        "path": "/results/20261215T171430Z-14b99d/stream/stream/original",
+        "sha256": "29787532adb1ffba794f9e007c7c4dde0a4d31142c4d30ac2db478a7a7183fcc",
+        "file_bytes": 28752
+      },
+      "baseline": {
+        "path": "/results/20261215T171430Z-14b99d/stream/stream/baseline",
+        "sha256": "6596d729c5e074bba158561bccb8ee72b55f18aadc56f34c90b071437eed43f8",
+        "file_bytes": 6297872
+      },
+      "patched-off": {
+        "path": "/results/20261215T171430Z-14b99d/stream/stream/patched-off",
+        "sha256": "9c12e20970902b5560c9053f0f886b6971e90342e4e34f565b8bf9485d5c81f3",
+        "file_bytes": 6297872
+      },
+      "patched-on": {
+        "path": "/results/20261215T171430Z-14b99d/stream/stream/patched-on",
+        "sha256": "fc9acc382f3b0d98adff79b2f6e18112262f6f21e770845e1fae5a74d30aae88",
+        "file_bytes": 6297904
+      },
+      "global-align16": {
+        "path": "/results/20261215T171430Z-14b99d/stream/stream/global-align16",
+        "sha256": "48dd7c20884ad528d0e4955dff695a01dcac7086304edfaba0daf9114eb35b07",
+        "file_bytes": 6297904
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "stream-64mb",
+      "role": "negative-candidate",
+      "correctness": "passed",
+      "timed": true,
+      "variants": {
+        "original": {
+          "median_seconds": 0.332864189,
+          "min_seconds": 0.317143295,
+          "max_seconds": 0.386569993,
+          "coefficient_of_variation": 0.04914069025320289,
+          "speedup_median_paired_ratio": 1.011534583854394,
+          "speedup_bootstrap_95_ci": [
+            0.9838023552513805,
+            1.0588839947389594
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "baseline": {
+          "median_seconds": 0.333221672,
+          "min_seconds": 0.324199747,
+          "max_seconds": 0.365615804,
+          "coefficient_of_variation": 0.04187059504055052,
+          "speedup_median_paired_ratio": 1.0,
+          "speedup_bootstrap_95_ci": [
+            1.0,
+            1.0
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-off": {
+          "median_seconds": 0.32757957,
+          "min_seconds": 0.320328432,
+          "max_seconds": 0.354490159,
+          "coefficient_of_variation": 0.03285723103668449,
+          "speedup_median_paired_ratio": 1.0249498540061566,
+          "speedup_bootstrap_95_ci": [
+            1.0154870894657197,
+            1.0366848818276673
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-on": {
+          "median_seconds": 0.329792938,
+          "min_seconds": 0.320994005,
+          "max_seconds": 0.371815482,
+          "coefficient_of_variation": 0.041312324783965564,
+          "speedup_median_paired_ratio": 1.0103966265038702,
+          "speedup_bootstrap_95_ci": [
+            0.9921220185962145,
+            1.0403483144770933
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "global-align16": {
+          "median_seconds": 0.339245122,
+          "min_seconds": 0.317906027,
+          "max_seconds": 0.360329358,
+          "coefficient_of_variation": 0.03192928118349416,
+          "speedup_median_paired_ratio": 1.0077194791014683,
+          "speedup_bootstrap_95_ci": [
+            0.989458052006405,
+            1.0431484844108965
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        }
+      }
+    },
+    {
+      "case": "stream-tiny",
+      "correctness": "passed",
+      "timed": false
+    }
+  ],
+  "interpretation": "Speedup > 1 means faster than timing_reference. This is not proof of universal non-regression. PMU counters are not measured by this script."
+}

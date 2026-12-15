@@ -1,0 +1,20 @@
+[
+  "python3",
+  "tools/baseline.py",
+  "--bolt",
+  "/opt/bolt-upstream/bin/llvm-bolt",
+  "--patched-bolt",
+  "/opt/bolt/bin/llvm-bolt",
+  "--new-option=--pack-hot-leaf-functions",
+  "--naive-align16",
+  "--cases",
+  "/results/20261215T171430Z-14b99d/stream-cases.json",
+  "--out",
+  "/results/20261215T171430Z-14b99d/stream",
+  "--rounds",
+  "15",
+  "--warmups",
+  "2",
+  "--cpu",
+  "0"
+]

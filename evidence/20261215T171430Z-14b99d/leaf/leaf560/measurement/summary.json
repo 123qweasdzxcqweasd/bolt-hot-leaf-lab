@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "metadata": {
+    "rounds": 15,
+    "warmups": 2,
+    "random_seed": 20261117,
+    "cpu": 0,
+    "binary_files": {
+      "original": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf560/original",
+        "sha256": "c66ca6df9ad94f433b6b74c2383503d6c2196e22116c063b1c89804043b9f4bb",
+        "file_bytes": 171640
+      },
+      "baseline": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf560/baseline",
+        "sha256": "7b4eb77864138a303c2b5ca52518daceb0b2c4f17fcb901f0eec1f99a8ef8d9f",
+        "file_bytes": 6347680
+      },
+      "patched-off": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf560/patched-off",
+        "sha256": "de65b0422da4ddc2d010e2925f3390070977ada8044c9adb90f1511e82298658",
+        "file_bytes": 6347664
+      },
+      "patched-on": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf560/patched-on",
+        "sha256": "7eebeb29a4ac18633b6f0f53d330f07423e25530f6d8349bac8e3cdfee1f46d2",
+        "file_bytes": 6347696
+      },
+      "global-align16": {
+        "path": "/results/20261215T171430Z-14b99d/leaf/leaf560/global-align16",
+        "sha256": "ce25c9f75f66fedce3bc8ceeabb498f260d93b1cd52d4f9e3f5e9ac3fae97519",
+        "file_bytes": 6347696
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "leaf560-eval",
+      "role": "constructed-capacity-pressure",
+      "correctness": "passed",
+      "timed": true,
+      "variants": {
+        "original": {
+          "median_seconds": 0.278357798,
+          "min_seconds": 0.222185024,
+          "max_seconds": 0.312080346,
+          "coefficient_of_variation": 0.07622282289341635,
+          "speedup_median_paired_ratio": 1.000088063355158,
+          "speedup_bootstrap_95_ci": [
+            0.9020927413455134,
+            1.0530557508076497
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "baseline": {
+          "median_seconds": 0.26748585,
+          "min_seconds": 0.226101013,
+          "max_seconds": 0.303983627,
+          "coefficient_of_variation": 0.07703890101883147,
+          "speedup_median_paired_ratio": 1.0,
+          "speedup_bootstrap_95_ci": [
+            1.0,
+            1.0
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-off": {
+          "median_seconds": 0.270667598,
+          "min_seconds": 0.251797696,
+          "max_seconds": 0.318595036,
+          "coefficient_of_variation": 0.06553046658095053,
+          "speedup_median_paired_ratio": 0.9668215427024377,
+          "speedup_bootstrap_95_ci": [
+            0.9540956144692235,
+            1.0394418461318295
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-on": {
+          "median_seconds": 0.286808066,
+          "min_seconds": 0.240777653,
+          "max_seconds": 0.353279602,
+          "coefficient_of_variation": 0.08399172242458255,
+          "speedup_median_paired_ratio": 0.9361059863633497,
+          "speedup_bootstrap_95_ci": [
+            0.9099959831673634,
+            0.9787813095027718
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "global-align16": {
+          "median_seconds": 0.288585883,
+          "min_seconds": 0.247854626,
+          "max_seconds": 0.324433504,
+          "coefficient_of_variation": 0.07673625688647183,
+          "speedup_median_paired_ratio": 0.9261987195995639,
+          "speedup_bootstrap_95_ci": [
+            0.9121241328106084,
+            0.9525778457973155
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        }
+      }
+    },
+    {
+      "case": "leaf560-tiny",
+      "correctness": "passed",
+      "timed": false
+    }
+  ],
+  "interpretation": "Speedup > 1 means faster than timing_reference. This is not proof of universal non-regression. PMU counters are not measured by this script."
+}

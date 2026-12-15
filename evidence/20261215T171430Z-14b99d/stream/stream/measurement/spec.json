@@ -1,0 +1,58 @@
+{
+  "reference": "original",
+  "timing_reference": "baseline",
+  "variants": [
+    {
+      "name": "original",
+      "command": [
+        "/results/20261215T171430Z-14b99d/stream/stream/original"
+      ]
+    },
+    {
+      "name": "baseline",
+      "command": [
+        "/results/20261215T171430Z-14b99d/stream/stream/baseline"
+      ]
+    },
+    {
+      "name": "patched-off",
+      "command": [
+        "/results/20261215T171430Z-14b99d/stream/stream/patched-off"
+      ]
+    },
+    {
+      "name": "patched-on",
+      "command": [
+        "/results/20261215T171430Z-14b99d/stream/stream/patched-on"
+      ]
+    },
+    {
+      "name": "global-align16",
+      "command": [
+        "/results/20261215T171430Z-14b99d/stream/stream/global-align16"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "stream-64mb",
+      "args": [
+        "16777216",
+        "40",
+        "7"
+      ],
+      "role": "negative-candidate"
+    },
+    {
+      "name": "stream-tiny",
+      "args": [
+        "1",
+        "2",
+        "17"
+      ],
+      "role": "correctness-only",
+      "timed": false
+    }
+  ],
+  "timeout_seconds": 120
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261215T170749Z-c699fe/stream/stream/original"
+  ],
+  "returncode": 0,
+  "seconds": 0.0022203380003702478
+}

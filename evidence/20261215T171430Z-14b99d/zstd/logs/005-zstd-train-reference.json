@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/results/20261215T171430Z-14b99d/zstd/zstd/original",
+    "-q",
+    "-5",
+    "-c",
+    "/project/build/zstd/training.bin"
+  ],
+  "returncode": 0,
+  "seconds": 0.022753534999537806
+}

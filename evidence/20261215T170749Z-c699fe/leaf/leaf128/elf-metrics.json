@@ -1,0 +1,4648 @@
+{
+  "original": {
+    "allocated_image": {
+      "entry": 4198688,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "5978480398fc48bfa6c56246117c5bc1a40145463a2faca541e5e91d5067ff79"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195160,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "39c372c4bc7689e3c00a76f134785ebf1cc455e7e06a406a22911f4b5e5ab353"
+        },
+        ".note.ABI-tag": {
+          "address": 4195196,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195232,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "48cfe1ab1829f57db09a70309886d1c9ea74792325f08c76c116fbd31f78343a"
+        },
+        ".dynsym": {
+          "address": 4195264,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "dd3be6441f4ceae92f179fc8722aa61df88daec0eed3e2a204401867c623f4be"
+        },
+        ".dynstr": {
+          "address": 4195384,
+          "bytes": 101,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "1cbab6a60268b3f805de30a5accfe762b2adaa58d27e2442f31e22f6eca42404"
+        },
+        ".gnu.version": {
+          "address": 4195486,
+          "bytes": 10,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "2b1bdca50298b3eaad8f67739caa63e79d4a770b3683bec0ab379bc4361acd97"
+        },
+        ".gnu.version_r": {
+          "address": 4195496,
+          "bytes": 64,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "e881290ffd1345c683508659b9b770387fb81b896aa14992dda70531bcb6c5a0"
+        },
+        ".rela.dyn": {
+          "address": 4195560,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "15f45298ca8ab6a8f7d717c1e2da5b17325a06f978f72f5ceaf3c9beafbb956b"
+        },
+        ".rela.plt": {
+          "address": 4195608,
+          "bytes": 48,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "8bec5347022f39f36ff82a71c88dbb82f0a735b5976f870bfc7d0c7ce1717a1c"
+        },
+        ".init": {
+          "address": 4198400,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "bb5d13571443f8458bf1cd85a10cb78a94dbaaa9db5ab57214fbef650ddfb744"
+        },
+        ".plt": {
+          "address": 4198432,
+          "bytes": 48,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "fbbca268fa9b625a11b4fddb68c2fcf6db1c34fbf4db3bb4c6b1faed7467e8c7"
+        },
+        ".text": {
+          "address": 4198528,
+          "bytes": 9676,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "ffd12acbab43f2e134be62bcb73f497ab6332e372d6147b9187c1178ac357251"
+        },
+        ".fini": {
+          "address": 4208204,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 4210688,
+          "bytes": 12,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "259ae6c0655aa5d7aefd5f37d0fc8c0bb2884e95c583e39090396a68c14738e0"
+        },
+        ".eh_frame_hdr": {
+          "address": 4210700,
+          "bytes": 1076,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "2e9cfefd5c1c09f90212b0f37a604066bb2d1ec7eaaddc0305e03a842af7c102"
+        },
+        ".eh_frame": {
+          "address": 4211776,
+          "bytes": 2744,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "795e04055ed61027a046f73971769bcd12a0f1300ece9d05278845decc7f6b01"
+        },
+        ".init_array": {
+          "address": 4218360,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "5035b77a9479df364944f08fc3f67981abbcdab1e52fcbfa48c09a9a744f89bf"
+        },
+        ".fini_array": {
+          "address": 4218368,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "eef6be6dcf1babd990236b2ca2e9a957af6b16a21ddd49095a67ad19b99d5115"
+        },
+        ".dynamic": {
+          "address": 4218376,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "b773f7d46cc0689e7f5ecd2cc3b76e5bf77734ddd6eb021beb6f90ae55769086"
+        },
+        ".got": {
+          "address": 4218840,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 4218856,
+          "bytes": 40,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "fd438697c2f9a1d5107bc2fdd11bf49abb1876ce0261bdcd2440b0329d757c43"
+        },
+        ".data": {
+          "address": 4218896,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".tm_clone_table": {
+          "address": 4218912,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 4218912,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 1,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          1352,
+          1352,
+          4096
+        ],
+        [
+          1,
+          5,
+          4096,
+          4198400,
+          4198400,
+          9817,
+          9817,
+          4096
+        ],
+        [
+          1,
+          4,
+          16384,
+          4210688,
+          4210688,
+          3832,
+          3832,
+          4096
+        ],
+        [
+          1,
+          6,
+          24056,
+          4218360,
+          4218360,
+          552,
+          560,
+          4096
+        ]
+      ]
+    },
+    "executable_section_bytes": 9764,
+    "leaf_count": 128,
+    "leaf_span_bytes": 8168,
+    "leaves": {
+      "leaf_0085": {
+        "address": 4204416,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0048": {
+        "address": 4202048,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0089": {
+        "address": 4204672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0083": {
+        "address": 4204288,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0046": {
+        "address": 4201920,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0087": {
+        "address": 4204544,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0070": {
+        "address": 4203456,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0035": {
+        "address": 4201216,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0033": {
+        "address": 4201088,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0031": {
+        "address": 4200960,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0117": {
+        "address": 4206464,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0119": {
+        "address": 4206592,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0115": {
+        "address": 4206336,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0109": {
+        "address": 4205952,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0111": {
+        "address": 4206080,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0113": {
+        "address": 4206208,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0091": {
+        "address": 4204800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0056": {
+        "address": 4202560,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0095": {
+        "address": 4205056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0054": {
+        "address": 4202432,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0019": {
+        "address": 4200192,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0093": {
+        "address": 4204928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0058": {
+        "address": 4202688,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0081": {
+        "address": 4204160,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0044": {
+        "address": 4201792,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0042": {
+        "address": 4201664,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0040": {
+        "address": 4201536,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0101": {
+        "address": 4205440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0103": {
+        "address": 4205568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0107": {
+        "address": 4205824,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0105": {
+        "address": 4205696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0097": {
+        "address": 4205184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0067": {
+        "address": 4203264,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0065": {
+        "address": 4203136,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0028": {
+        "address": 4200768,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0069": {
+        "address": 4203392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0052": {
+        "address": 4202304,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0017": {
+        "address": 4200064,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0050": {
+        "address": 4202176,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0015": {
+        "address": 4199936,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0013": {
+        "address": 4199808,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0011": {
+        "address": 4199680,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0099": {
+        "address": 4205312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0009": {
+        "address": 4199552,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0005": {
+        "address": 4199296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0003": {
+        "address": 4199168,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0007": {
+        "address": 4199424,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0001": {
+        "address": 4199040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0034": {
+        "address": 4201152,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0073": {
+        "address": 4203648,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0038": {
+        "address": 4201408,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0071": {
+        "address": 4203520,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0036": {
+        "address": 4201280,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0077": {
+        "address": 4203904,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0075": {
+        "address": 4203776,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0063": {
+        "address": 4203008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0026": {
+        "address": 4200640,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0061": {
+        "address": 4202880,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0024": {
+        "address": 4200512,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0022": {
+        "address": 4200384,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0020": {
+        "address": 4200256,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0123": {
+        "address": 4206848,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0125": {
+        "address": 4206976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0121": {
+        "address": 4206720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0127": {
+        "address": 4207104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0079": {
+        "address": 4204032,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0080": {
+        "address": 4204096,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0043": {
+        "address": 4201728,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0084": {
+        "address": 4204352,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0047": {
+        "address": 4201984,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0082": {
+        "address": 4204224,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0045": {
+        "address": 4201856,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0088": {
+        "address": 4204608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0086": {
+        "address": 4204480,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0049": {
+        "address": 4202112,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0032": {
+        "address": 4201024,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0030": {
+        "address": 4200896,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0114": {
+        "address": 4206272,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0116": {
+        "address": 4206400,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0112": {
+        "address": 4206144,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0110": {
+        "address": 4206016,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0118": {
+        "address": 4206528,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0051": {
+        "address": 4202240,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0016": {
+        "address": 4200000,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0090": {
+        "address": 4204736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0055": {
+        "address": 4202496,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0053": {
+        "address": 4202368,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0018": {
+        "address": 4200128,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0094": {
+        "address": 4204992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0059": {
+        "address": 4202752,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0092": {
+        "address": 4204864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0057": {
+        "address": 4202624,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0041": {
+        "address": 4201600,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0104": {
+        "address": 4205632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0106": {
+        "address": 4205760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0108": {
+        "address": 4205888,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0102": {
+        "address": 4205504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0100": {
+        "address": 4205376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0098": {
+        "address": 4205248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0096": {
+        "address": 4205120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0062": {
+        "address": 4202944,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0025": {
+        "address": 4200576,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0066": {
+        "address": 4203200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0029": {
+        "address": 4200832,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0064": {
+        "address": 4203072,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0027": {
+        "address": 4200704,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0068": {
+        "address": 4203328,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0014": {
+        "address": 4199872,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0012": {
+        "address": 4199744,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0010": {
+        "address": 4199616,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0008": {
+        "address": 4199488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0006": {
+        "address": 4199360,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0004": {
+        "address": 4199232,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0000": {
+        "address": 4198976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0002": {
+        "address": 4199104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0074": {
+        "address": 4203712,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0039": {
+        "address": 4201472,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0078": {
+        "address": 4203968,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0072": {
+        "address": 4203584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0037": {
+        "address": 4201344,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0076": {
+        "address": 4203840,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0060": {
+        "address": 4202816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0023": {
+        "address": 4200448,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0021": {
+        "address": 4200320,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0126": {
+        "address": 4207040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0124": {
+        "address": 4206912,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0120": {
+        "address": 4206656,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0122": {
+        "address": 4206784,
+        "bytes": 40,
+        "section": ".text"
+      }
+    }
+  },
+  "baseline": {
+    "allocated_image": {
+      "entry": 8398144,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "5978480398fc48bfa6c56246117c5bc1a40145463a2faca541e5e91d5067ff79"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195160,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "e986f8a2de572403c0f6d8e69f0770c5f22d4b1eee0378946f15d9be609b9fcf"
+        },
+        ".note.ABI-tag": {
+          "address": 4195196,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195232,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "48cfe1ab1829f57db09a70309886d1c9ea74792325f08c76c116fbd31f78343a"
+        },
+        ".dynsym": {
+          "address": 4195264,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "dd3be6441f4ceae92f179fc8722aa61df88daec0eed3e2a204401867c623f4be"
+        },
+        ".dynstr": {
+          "address": 4195384,
+          "bytes": 101,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "1cbab6a60268b3f805de30a5accfe762b2adaa58d27e2442f31e22f6eca42404"
+        },
+        ".gnu.version": {
+          "address": 4195486,
+          "bytes": 10,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "2b1bdca50298b3eaad8f67739caa63e79d4a770b3683bec0ab379bc4361acd97"
+        },
+        ".gnu.version_r": {
+          "address": 4195496,
+          "bytes": 64,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "e881290ffd1345c683508659b9b770387fb81b896aa14992dda70531bcb6c5a0"
+        },
+        ".rela.dyn": {
+          "address": 4195560,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "15f45298ca8ab6a8f7d717c1e2da5b17325a06f978f72f5ceaf3c9beafbb956b"
+        },
+        ".rela.plt": {
+          "address": 4195608,
+          "bytes": 48,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "8bec5347022f39f36ff82a71c88dbb82f0a735b5976f870bfc7d0c7ce1717a1c"
+        },
+        ".init": {
+          "address": 4198400,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "bb5d13571443f8458bf1cd85a10cb78a94dbaaa9db5ab57214fbef650ddfb744"
+        },
+        ".plt": {
+          "address": 4198432,
+          "bytes": 48,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "fbbca268fa9b625a11b4fddb68c2fcf6db1c34fbf4db3bb4c6b1faed7467e8c7"
+        },
+        ".bolt.org.text": {
+          "address": 4198528,
+          "bytes": 9676,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "ffd12acbab43f2e134be62bcb73f497ab6332e372d6147b9187c1178ac357251"
+        },
+        ".fini": {
+          "address": 4208204,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 4210688,
+          "bytes": 12,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "259ae6c0655aa5d7aefd5f37d0fc8c0bb2884e95c583e39090396a68c14738e0"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 4210700,
+          "bytes": 1076,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "2e9cfefd5c1c09f90212b0f37a604066bb2d1ec7eaaddc0305e03a842af7c102"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 4211776,
+          "bytes": 2744,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "795e04055ed61027a046f73971769bcd12a0f1300ece9d05278845decc7f6b01"
+        },
+        ".init_array": {
+          "address": 4218360,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "27d64709b12a56005578a072b04f3967face4b414877eb79c9afb59a7722c507"
+        },
+        ".fini_array": {
+          "address": 4218368,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "4a9eabbfd83f0d9d28ef114669bd8616b2d9781e6eb1ecba9a4ebadd4c808c4d"
+        },
+        ".dynamic": {
+          "address": 4218376,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "72821cb40647ca2cf782e86dfdf0308ea9478e2bdc752d7aa4f68d6bd061f098"
+        },
+        ".got": {
+          "address": 4218840,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 4218856,
+          "bytes": 40,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "fd438697c2f9a1d5107bc2fdd11bf49abb1876ce0261bdcd2440b0329d757c43"
+        },
+        ".data": {
+          "address": 4218896,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".tm_clone_table": {
+          "address": 4218912,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 4218912,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 1,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 9574,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "5ff8c0cba63d2dd5b04724732c0166aecdb45f281b3f012748662cbbaf7ed997"
+        },
+        ".eh_frame_hdr": {
+          "address": 10491200,
+          "bytes": 2124,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9e8df1773a856cf8ce439657d58ab710f2d48982b2b8ab9d95631e6414d47da6"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 5440,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "edbde2ab5af604ef21304fff49dc4286c2828e0189738eaafeba1f0d516c7265"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          1352,
+          1352,
+          4096
+        ],
+        [
+          1,
+          5,
+          4096,
+          4198400,
+          4198400,
+          9817,
+          9817,
+          4096
+        ],
+        [
+          1,
+          4,
+          16384,
+          4210688,
+          4210688,
+          3832,
+          3832,
+          4096
+        ],
+        [
+          1,
+          6,
+          24056,
+          4218360,
+          4218360,
+          552,
+          560,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4201868,
+          4201868,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 19338,
+    "leaf_count": 128,
+    "leaf_span_bytes": 9192,
+    "leaves": {
+      "leaf_0085": {
+        "address": 8396352,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0048": {
+        "address": 8389504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0089": {
+        "address": 8396096,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0083": {
+        "address": 8396480,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0046": {
+        "address": 8389632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0087": {
+        "address": 8396224,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0070": {
+        "address": 8397312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0035": {
+        "address": 8390336,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0033": {
+        "address": 8390464,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0031": {
+        "address": 8390592,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0117": {
+        "address": 8394304,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0119": {
+        "address": 8394176,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0115": {
+        "address": 8394432,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0109": {
+        "address": 8394816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0111": {
+        "address": 8394688,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0113": {
+        "address": 8394560,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0091": {
+        "address": 8395968,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0056": {
+        "address": 8388992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0095": {
+        "address": 8395712,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0054": {
+        "address": 8389120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0019": {
+        "address": 8391360,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0093": {
+        "address": 8395840,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0058": {
+        "address": 8388864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0081": {
+        "address": 8396608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0044": {
+        "address": 8389760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0042": {
+        "address": 8389888,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0040": {
+        "address": 8390016,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0101": {
+        "address": 8395328,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0103": {
+        "address": 8395200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0107": {
+        "address": 8394944,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0105": {
+        "address": 8395072,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0097": {
+        "address": 8395584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0067": {
+        "address": 8397504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0065": {
+        "address": 8397632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0028": {
+        "address": 8390784,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0069": {
+        "address": 8397376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0052": {
+        "address": 8389248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0017": {
+        "address": 8391488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0050": {
+        "address": 8389376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0015": {
+        "address": 8391616,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0013": {
+        "address": 8391744,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0011": {
+        "address": 8391872,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0099": {
+        "address": 8395456,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0009": {
+        "address": 8392000,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0005": {
+        "address": 8392256,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0003": {
+        "address": 8392384,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0007": {
+        "address": 8392128,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0001": {
+        "address": 8392512,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0034": {
+        "address": 8390400,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0073": {
+        "address": 8397120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0038": {
+        "address": 8390144,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0071": {
+        "address": 8397248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0036": {
+        "address": 8390272,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0077": {
+        "address": 8396864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0075": {
+        "address": 8396992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0063": {
+        "address": 8397760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0026": {
+        "address": 8390912,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0061": {
+        "address": 8388672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0024": {
+        "address": 8391040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0022": {
+        "address": 8391168,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0020": {
+        "address": 8391296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0123": {
+        "address": 8393920,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0125": {
+        "address": 8393792,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0121": {
+        "address": 8394048,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0127": {
+        "address": 8393676,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0079": {
+        "address": 8396736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0080": {
+        "address": 8396672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0043": {
+        "address": 8389824,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0084": {
+        "address": 8396416,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0047": {
+        "address": 8389568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0082": {
+        "address": 8396544,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0045": {
+        "address": 8389696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0088": {
+        "address": 8396160,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0086": {
+        "address": 8396288,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0049": {
+        "address": 8389440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0032": {
+        "address": 8390528,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0030": {
+        "address": 8390656,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0114": {
+        "address": 8394496,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0116": {
+        "address": 8394368,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0112": {
+        "address": 8394624,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0110": {
+        "address": 8394752,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0118": {
+        "address": 8394240,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0051": {
+        "address": 8389312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0016": {
+        "address": 8391552,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0090": {
+        "address": 8396032,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0055": {
+        "address": 8389056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0053": {
+        "address": 8389184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0018": {
+        "address": 8391424,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0094": {
+        "address": 8395776,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0059": {
+        "address": 8388800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0092": {
+        "address": 8395904,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0057": {
+        "address": 8388928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0041": {
+        "address": 8389952,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0104": {
+        "address": 8395136,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0106": {
+        "address": 8395008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0108": {
+        "address": 8394880,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0102": {
+        "address": 8395264,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0100": {
+        "address": 8395392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0098": {
+        "address": 8395520,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0096": {
+        "address": 8395648,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0062": {
+        "address": 8388608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0025": {
+        "address": 8390976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0066": {
+        "address": 8397568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0029": {
+        "address": 8390720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0064": {
+        "address": 8397696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0027": {
+        "address": 8390848,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0068": {
+        "address": 8397440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0014": {
+        "address": 8391680,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0012": {
+        "address": 8391808,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0010": {
+        "address": 8391936,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0008": {
+        "address": 8392064,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0006": {
+        "address": 8392192,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0004": {
+        "address": 8392320,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0000": {
+        "address": 8392576,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0002": {
+        "address": 8392448,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0074": {
+        "address": 8397056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0039": {
+        "address": 8390080,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0078": {
+        "address": 8396800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0072": {
+        "address": 8397184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0037": {
+        "address": 8390208,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0076": {
+        "address": 8396928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0060": {
+        "address": 8388736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0023": {
+        "address": 8391104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0021": {
+        "address": 8391232,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0126": {
+        "address": 8393728,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0124": {
+        "address": 8393856,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0120": {
+        "address": 8394112,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0122": {
+        "address": 8393984,
+        "bytes": 40,
+        "section": ".text"
+      }
+    }
+  },
+  "patched-off": {
+    "allocated_image": {
+      "entry": 8398144,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "5978480398fc48bfa6c56246117c5bc1a40145463a2faca541e5e91d5067ff79"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195160,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "e986f8a2de572403c0f6d8e69f0770c5f22d4b1eee0378946f15d9be609b9fcf"
+        },
+        ".note.ABI-tag": {
+          "address": 4195196,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195232,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "48cfe1ab1829f57db09a70309886d1c9ea74792325f08c76c116fbd31f78343a"
+        },
+        ".dynsym": {
+          "address": 4195264,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "dd3be6441f4ceae92f179fc8722aa61df88daec0eed3e2a204401867c623f4be"
+        },
+        ".dynstr": {
+          "address": 4195384,
+          "bytes": 101,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "1cbab6a60268b3f805de30a5accfe762b2adaa58d27e2442f31e22f6eca42404"
+        },
+        ".gnu.version": {
+          "address": 4195486,
+          "bytes": 10,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "2b1bdca50298b3eaad8f67739caa63e79d4a770b3683bec0ab379bc4361acd97"
+        },
+        ".gnu.version_r": {
+          "address": 4195496,
+          "bytes": 64,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "e881290ffd1345c683508659b9b770387fb81b896aa14992dda70531bcb6c5a0"
+        },
+        ".rela.dyn": {
+          "address": 4195560,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "15f45298ca8ab6a8f7d717c1e2da5b17325a06f978f72f5ceaf3c9beafbb956b"
+        },
+        ".rela.plt": {
+          "address": 4195608,
+          "bytes": 48,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "8bec5347022f39f36ff82a71c88dbb82f0a735b5976f870bfc7d0c7ce1717a1c"
+        },
+        ".init": {
+          "address": 4198400,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "bb5d13571443f8458bf1cd85a10cb78a94dbaaa9db5ab57214fbef650ddfb744"
+        },
+        ".plt": {
+          "address": 4198432,
+          "bytes": 48,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "fbbca268fa9b625a11b4fddb68c2fcf6db1c34fbf4db3bb4c6b1faed7467e8c7"
+        },
+        ".bolt.org.text": {
+          "address": 4198528,
+          "bytes": 9676,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "ffd12acbab43f2e134be62bcb73f497ab6332e372d6147b9187c1178ac357251"
+        },
+        ".fini": {
+          "address": 4208204,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 4210688,
+          "bytes": 12,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "259ae6c0655aa5d7aefd5f37d0fc8c0bb2884e95c583e39090396a68c14738e0"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 4210700,
+          "bytes": 1076,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "2e9cfefd5c1c09f90212b0f37a604066bb2d1ec7eaaddc0305e03a842af7c102"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 4211776,
+          "bytes": 2744,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "795e04055ed61027a046f73971769bcd12a0f1300ece9d05278845decc7f6b01"
+        },
+        ".init_array": {
+          "address": 4218360,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "27d64709b12a56005578a072b04f3967face4b414877eb79c9afb59a7722c507"
+        },
+        ".fini_array": {
+          "address": 4218368,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "4a9eabbfd83f0d9d28ef114669bd8616b2d9781e6eb1ecba9a4ebadd4c808c4d"
+        },
+        ".dynamic": {
+          "address": 4218376,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "72821cb40647ca2cf782e86dfdf0308ea9478e2bdc752d7aa4f68d6bd061f098"
+        },
+        ".got": {
+          "address": 4218840,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 4218856,
+          "bytes": 40,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "fd438697c2f9a1d5107bc2fdd11bf49abb1876ce0261bdcd2440b0329d757c43"
+        },
+        ".data": {
+          "address": 4218896,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".tm_clone_table": {
+          "address": 4218912,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 4218912,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 1,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 9574,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "5ff8c0cba63d2dd5b04724732c0166aecdb45f281b3f012748662cbbaf7ed997"
+        },
+        ".eh_frame_hdr": {
+          "address": 10491200,
+          "bytes": 2124,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9e8df1773a856cf8ce439657d58ab710f2d48982b2b8ab9d95631e6414d47da6"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 5440,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "edbde2ab5af604ef21304fff49dc4286c2828e0189738eaafeba1f0d516c7265"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          1352,
+          1352,
+          4096
+        ],
+        [
+          1,
+          5,
+          4096,
+          4198400,
+          4198400,
+          9817,
+          9817,
+          4096
+        ],
+        [
+          1,
+          4,
+          16384,
+          4210688,
+          4210688,
+          3832,
+          3832,
+          4096
+        ],
+        [
+          1,
+          6,
+          24056,
+          4218360,
+          4218360,
+          552,
+          560,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4201868,
+          4201868,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 19338,
+    "leaf_count": 128,
+    "leaf_span_bytes": 9192,
+    "leaves": {
+      "leaf_0085": {
+        "address": 8396352,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0048": {
+        "address": 8389504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0089": {
+        "address": 8396096,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0083": {
+        "address": 8396480,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0046": {
+        "address": 8389632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0087": {
+        "address": 8396224,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0070": {
+        "address": 8397312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0035": {
+        "address": 8390336,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0033": {
+        "address": 8390464,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0031": {
+        "address": 8390592,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0117": {
+        "address": 8394304,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0119": {
+        "address": 8394176,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0115": {
+        "address": 8394432,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0109": {
+        "address": 8394816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0111": {
+        "address": 8394688,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0113": {
+        "address": 8394560,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0091": {
+        "address": 8395968,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0056": {
+        "address": 8388992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0095": {
+        "address": 8395712,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0054": {
+        "address": 8389120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0019": {
+        "address": 8391360,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0093": {
+        "address": 8395840,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0058": {
+        "address": 8388864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0081": {
+        "address": 8396608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0044": {
+        "address": 8389760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0042": {
+        "address": 8389888,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0040": {
+        "address": 8390016,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0101": {
+        "address": 8395328,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0103": {
+        "address": 8395200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0107": {
+        "address": 8394944,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0105": {
+        "address": 8395072,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0097": {
+        "address": 8395584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0067": {
+        "address": 8397504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0065": {
+        "address": 8397632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0028": {
+        "address": 8390784,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0069": {
+        "address": 8397376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0052": {
+        "address": 8389248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0017": {
+        "address": 8391488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0050": {
+        "address": 8389376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0015": {
+        "address": 8391616,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0013": {
+        "address": 8391744,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0011": {
+        "address": 8391872,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0099": {
+        "address": 8395456,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0009": {
+        "address": 8392000,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0005": {
+        "address": 8392256,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0003": {
+        "address": 8392384,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0007": {
+        "address": 8392128,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0001": {
+        "address": 8392512,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0034": {
+        "address": 8390400,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0073": {
+        "address": 8397120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0038": {
+        "address": 8390144,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0071": {
+        "address": 8397248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0036": {
+        "address": 8390272,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0077": {
+        "address": 8396864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0075": {
+        "address": 8396992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0063": {
+        "address": 8397760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0026": {
+        "address": 8390912,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0061": {
+        "address": 8388672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0024": {
+        "address": 8391040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0022": {
+        "address": 8391168,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0020": {
+        "address": 8391296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0123": {
+        "address": 8393920,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0125": {
+        "address": 8393792,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0121": {
+        "address": 8394048,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0127": {
+        "address": 8393676,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0079": {
+        "address": 8396736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0080": {
+        "address": 8396672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0043": {
+        "address": 8389824,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0084": {
+        "address": 8396416,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0047": {
+        "address": 8389568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0082": {
+        "address": 8396544,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0045": {
+        "address": 8389696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0088": {
+        "address": 8396160,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0086": {
+        "address": 8396288,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0049": {
+        "address": 8389440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0032": {
+        "address": 8390528,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0030": {
+        "address": 8390656,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0114": {
+        "address": 8394496,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0116": {
+        "address": 8394368,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0112": {
+        "address": 8394624,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0110": {
+        "address": 8394752,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0118": {
+        "address": 8394240,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0051": {
+        "address": 8389312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0016": {
+        "address": 8391552,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0090": {
+        "address": 8396032,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0055": {
+        "address": 8389056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0053": {
+        "address": 8389184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0018": {
+        "address": 8391424,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0094": {
+        "address": 8395776,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0059": {
+        "address": 8388800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0092": {
+        "address": 8395904,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0057": {
+        "address": 8388928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0041": {
+        "address": 8389952,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0104": {
+        "address": 8395136,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0106": {
+        "address": 8395008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0108": {
+        "address": 8394880,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0102": {
+        "address": 8395264,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0100": {
+        "address": 8395392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0098": {
+        "address": 8395520,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0096": {
+        "address": 8395648,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0062": {
+        "address": 8388608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0025": {
+        "address": 8390976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0066": {
+        "address": 8397568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0029": {
+        "address": 8390720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0064": {
+        "address": 8397696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0027": {
+        "address": 8390848,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0068": {
+        "address": 8397440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0014": {
+        "address": 8391680,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0012": {
+        "address": 8391808,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0010": {
+        "address": 8391936,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0008": {
+        "address": 8392064,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0006": {
+        "address": 8392192,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0004": {
+        "address": 8392320,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0000": {
+        "address": 8392576,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0002": {
+        "address": 8392448,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0074": {
+        "address": 8397056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0039": {
+        "address": 8390080,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0078": {
+        "address": 8396800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0072": {
+        "address": 8397184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0037": {
+        "address": 8390208,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0076": {
+        "address": 8396928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0060": {
+        "address": 8388736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0023": {
+        "address": 8391104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0021": {
+        "address": 8391232,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0126": {
+        "address": 8393728,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0124": {
+        "address": 8393856,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0120": {
+        "address": 8394112,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0122": {
+        "address": 8393984,
+        "bytes": 40,
+        "section": ".text"
+      }
+    }
+  },
+  "patched-on": {
+    "allocated_image": {
+      "entry": 8398144,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "5978480398fc48bfa6c56246117c5bc1a40145463a2faca541e5e91d5067ff79"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195160,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "e986f8a2de572403c0f6d8e69f0770c5f22d4b1eee0378946f15d9be609b9fcf"
+        },
+        ".note.ABI-tag": {
+          "address": 4195196,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195232,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "48cfe1ab1829f57db09a70309886d1c9ea74792325f08c76c116fbd31f78343a"
+        },
+        ".dynsym": {
+          "address": 4195264,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "dd3be6441f4ceae92f179fc8722aa61df88daec0eed3e2a204401867c623f4be"
+        },
+        ".dynstr": {
+          "address": 4195384,
+          "bytes": 101,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "1cbab6a60268b3f805de30a5accfe762b2adaa58d27e2442f31e22f6eca42404"
+        },
+        ".gnu.version": {
+          "address": 4195486,
+          "bytes": 10,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "2b1bdca50298b3eaad8f67739caa63e79d4a770b3683bec0ab379bc4361acd97"
+        },
+        ".gnu.version_r": {
+          "address": 4195496,
+          "bytes": 64,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "e881290ffd1345c683508659b9b770387fb81b896aa14992dda70531bcb6c5a0"
+        },
+        ".rela.dyn": {
+          "address": 4195560,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "15f45298ca8ab6a8f7d717c1e2da5b17325a06f978f72f5ceaf3c9beafbb956b"
+        },
+        ".rela.plt": {
+          "address": 4195608,
+          "bytes": 48,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "8bec5347022f39f36ff82a71c88dbb82f0a735b5976f870bfc7d0c7ce1717a1c"
+        },
+        ".init": {
+          "address": 4198400,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "bb5d13571443f8458bf1cd85a10cb78a94dbaaa9db5ab57214fbef650ddfb744"
+        },
+        ".plt": {
+          "address": 4198432,
+          "bytes": 48,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "fbbca268fa9b625a11b4fddb68c2fcf6db1c34fbf4db3bb4c6b1faed7467e8c7"
+        },
+        ".bolt.org.text": {
+          "address": 4198528,
+          "bytes": 9676,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "ffd12acbab43f2e134be62bcb73f497ab6332e372d6147b9187c1178ac357251"
+        },
+        ".fini": {
+          "address": 4208204,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 4210688,
+          "bytes": 12,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "259ae6c0655aa5d7aefd5f37d0fc8c0bb2884e95c583e39090396a68c14738e0"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 4210700,
+          "bytes": 1076,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "2e9cfefd5c1c09f90212b0f37a604066bb2d1ec7eaaddc0305e03a842af7c102"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 4211776,
+          "bytes": 2744,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "795e04055ed61027a046f73971769bcd12a0f1300ece9d05278845decc7f6b01"
+        },
+        ".init_array": {
+          "address": 4218360,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "27d64709b12a56005578a072b04f3967face4b414877eb79c9afb59a7722c507"
+        },
+        ".fini_array": {
+          "address": 4218368,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "4a9eabbfd83f0d9d28ef114669bd8616b2d9781e6eb1ecba9a4ebadd4c808c4d"
+        },
+        ".dynamic": {
+          "address": 4218376,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "72821cb40647ca2cf782e86dfdf0308ea9478e2bdc752d7aa4f68d6bd061f098"
+        },
+        ".got": {
+          "address": 4218840,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 4218856,
+          "bytes": 40,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "fd438697c2f9a1d5107bc2fdd11bf49abb1876ce0261bdcd2440b0329d757c43"
+        },
+        ".data": {
+          "address": 4218896,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".tm_clone_table": {
+          "address": 4218912,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 4218912,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 1,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 9574,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "5ff8c0cba63d2dd5b04724732c0166aecdb45f281b3f012748662cbbaf7ed997"
+        },
+        ".eh_frame_hdr": {
+          "address": 10491200,
+          "bytes": 2124,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9e8df1773a856cf8ce439657d58ab710f2d48982b2b8ab9d95631e6414d47da6"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 5440,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "edbde2ab5af604ef21304fff49dc4286c2828e0189738eaafeba1f0d516c7265"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          1352,
+          1352,
+          4096
+        ],
+        [
+          1,
+          5,
+          4096,
+          4198400,
+          4198400,
+          9817,
+          9817,
+          4096
+        ],
+        [
+          1,
+          4,
+          16384,
+          4210688,
+          4210688,
+          3832,
+          3832,
+          4096
+        ],
+        [
+          1,
+          6,
+          24056,
+          4218360,
+          4218360,
+          552,
+          560,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4201868,
+          4201868,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 19338,
+    "leaf_count": 128,
+    "leaf_span_bytes": 9192,
+    "leaves": {
+      "leaf_0085": {
+        "address": 8396352,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0048": {
+        "address": 8389504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0089": {
+        "address": 8396096,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0083": {
+        "address": 8396480,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0046": {
+        "address": 8389632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0087": {
+        "address": 8396224,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0070": {
+        "address": 8397312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0035": {
+        "address": 8390336,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0033": {
+        "address": 8390464,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0031": {
+        "address": 8390592,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0117": {
+        "address": 8394304,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0119": {
+        "address": 8394176,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0115": {
+        "address": 8394432,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0109": {
+        "address": 8394816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0111": {
+        "address": 8394688,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0113": {
+        "address": 8394560,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0091": {
+        "address": 8395968,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0056": {
+        "address": 8388992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0095": {
+        "address": 8395712,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0054": {
+        "address": 8389120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0019": {
+        "address": 8391360,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0093": {
+        "address": 8395840,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0058": {
+        "address": 8388864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0081": {
+        "address": 8396608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0044": {
+        "address": 8389760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0042": {
+        "address": 8389888,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0040": {
+        "address": 8390016,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0101": {
+        "address": 8395328,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0103": {
+        "address": 8395200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0107": {
+        "address": 8394944,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0105": {
+        "address": 8395072,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0097": {
+        "address": 8395584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0067": {
+        "address": 8397504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0065": {
+        "address": 8397632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0028": {
+        "address": 8390784,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0069": {
+        "address": 8397376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0052": {
+        "address": 8389248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0017": {
+        "address": 8391488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0050": {
+        "address": 8389376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0015": {
+        "address": 8391616,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0013": {
+        "address": 8391744,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0011": {
+        "address": 8391872,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0099": {
+        "address": 8395456,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0009": {
+        "address": 8392000,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0005": {
+        "address": 8392256,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0003": {
+        "address": 8392384,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0007": {
+        "address": 8392128,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0001": {
+        "address": 8392512,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0034": {
+        "address": 8390400,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0073": {
+        "address": 8397120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0038": {
+        "address": 8390144,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0071": {
+        "address": 8397248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0036": {
+        "address": 8390272,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0077": {
+        "address": 8396864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0075": {
+        "address": 8396992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0063": {
+        "address": 8397760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0026": {
+        "address": 8390912,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0061": {
+        "address": 8388672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0024": {
+        "address": 8391040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0022": {
+        "address": 8391168,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0020": {
+        "address": 8391296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0123": {
+        "address": 8393920,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0125": {
+        "address": 8393792,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0121": {
+        "address": 8394048,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0127": {
+        "address": 8393676,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0079": {
+        "address": 8396736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0080": {
+        "address": 8396672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0043": {
+        "address": 8389824,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0084": {
+        "address": 8396416,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0047": {
+        "address": 8389568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0082": {
+        "address": 8396544,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0045": {
+        "address": 8389696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0088": {
+        "address": 8396160,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0086": {
+        "address": 8396288,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0049": {
+        "address": 8389440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0032": {
+        "address": 8390528,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0030": {
+        "address": 8390656,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0114": {
+        "address": 8394496,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0116": {
+        "address": 8394368,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0112": {
+        "address": 8394624,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0110": {
+        "address": 8394752,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0118": {
+        "address": 8394240,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0051": {
+        "address": 8389312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0016": {
+        "address": 8391552,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0090": {
+        "address": 8396032,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0055": {
+        "address": 8389056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0053": {
+        "address": 8389184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0018": {
+        "address": 8391424,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0094": {
+        "address": 8395776,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0059": {
+        "address": 8388800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0092": {
+        "address": 8395904,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0057": {
+        "address": 8388928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0041": {
+        "address": 8389952,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0104": {
+        "address": 8395136,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0106": {
+        "address": 8395008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0108": {
+        "address": 8394880,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0102": {
+        "address": 8395264,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0100": {
+        "address": 8395392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0098": {
+        "address": 8395520,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0096": {
+        "address": 8395648,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0062": {
+        "address": 8388608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0025": {
+        "address": 8390976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0066": {
+        "address": 8397568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0029": {
+        "address": 8390720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0064": {
+        "address": 8397696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0027": {
+        "address": 8390848,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0068": {
+        "address": 8397440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0014": {
+        "address": 8391680,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0012": {
+        "address": 8391808,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0010": {
+        "address": 8391936,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0008": {
+        "address": 8392064,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0006": {
+        "address": 8392192,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0004": {
+        "address": 8392320,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0000": {
+        "address": 8392576,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0002": {
+        "address": 8392448,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0074": {
+        "address": 8397056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0039": {
+        "address": 8390080,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0078": {
+        "address": 8396800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0072": {
+        "address": 8397184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0037": {
+        "address": 8390208,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0076": {
+        "address": 8396928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0060": {
+        "address": 8388736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0023": {
+        "address": 8391104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0021": {
+        "address": 8391232,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0126": {
+        "address": 8393728,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0124": {
+        "address": 8393856,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0120": {
+        "address": 8394112,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0122": {
+        "address": 8393984,
+        "bytes": 40,
+        "section": ".text"
+      }
+    }
+  },
+  "global-align16": {
+    "allocated_image": {
+      "entry": 8396128,
+      "allocated_sections": {
+        ".interp": {
+          "address": 4195096,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00"
+        },
+        ".note.gnu.property": {
+          "address": 4195128,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 8,
+          "type": 7,
+          "sha256": "5978480398fc48bfa6c56246117c5bc1a40145463a2faca541e5e91d5067ff79"
+        },
+        ".note.gnu.build-id": {
+          "address": 4195160,
+          "bytes": 36,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "e986f8a2de572403c0f6d8e69f0770c5f22d4b1eee0378946f15d9be609b9fcf"
+        },
+        ".note.ABI-tag": {
+          "address": 4195196,
+          "bytes": 32,
+          "flags": 2,
+          "alignment": 4,
+          "type": 7,
+          "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313"
+        },
+        ".gnu.hash": {
+          "address": 4195232,
+          "bytes": 28,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048182,
+          "sha256": "48cfe1ab1829f57db09a70309886d1c9ea74792325f08c76c116fbd31f78343a"
+        },
+        ".dynsym": {
+          "address": 4195264,
+          "bytes": 120,
+          "flags": 2,
+          "alignment": 8,
+          "type": 11,
+          "sha256": "dd3be6441f4ceae92f179fc8722aa61df88daec0eed3e2a204401867c623f4be"
+        },
+        ".dynstr": {
+          "address": 4195384,
+          "bytes": 101,
+          "flags": 2,
+          "alignment": 1,
+          "type": 3,
+          "sha256": "1cbab6a60268b3f805de30a5accfe762b2adaa58d27e2442f31e22f6eca42404"
+        },
+        ".gnu.version": {
+          "address": 4195486,
+          "bytes": 10,
+          "flags": 2,
+          "alignment": 2,
+          "type": 1879048191,
+          "sha256": "2b1bdca50298b3eaad8f67739caa63e79d4a770b3683bec0ab379bc4361acd97"
+        },
+        ".gnu.version_r": {
+          "address": 4195496,
+          "bytes": 64,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1879048190,
+          "sha256": "e881290ffd1345c683508659b9b770387fb81b896aa14992dda70531bcb6c5a0"
+        },
+        ".rela.dyn": {
+          "address": 4195560,
+          "bytes": 48,
+          "flags": 2,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "15f45298ca8ab6a8f7d717c1e2da5b17325a06f978f72f5ceaf3c9beafbb956b"
+        },
+        ".rela.plt": {
+          "address": 4195608,
+          "bytes": 48,
+          "flags": 66,
+          "alignment": 8,
+          "type": 4,
+          "sha256": "8bec5347022f39f36ff82a71c88dbb82f0a735b5976f870bfc7d0c7ce1717a1c"
+        },
+        ".init": {
+          "address": 4198400,
+          "bytes": 27,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "bb5d13571443f8458bf1cd85a10cb78a94dbaaa9db5ab57214fbef650ddfb744"
+        },
+        ".plt": {
+          "address": 4198432,
+          "bytes": 48,
+          "flags": 6,
+          "alignment": 16,
+          "type": 1,
+          "sha256": "fbbca268fa9b625a11b4fddb68c2fcf6db1c34fbf4db3bb4c6b1faed7467e8c7"
+        },
+        ".bolt.org.text": {
+          "address": 4198528,
+          "bytes": 9676,
+          "flags": 6,
+          "alignment": 64,
+          "type": 1,
+          "sha256": "ffd12acbab43f2e134be62bcb73f497ab6332e372d6147b9187c1178ac357251"
+        },
+        ".fini": {
+          "address": 4208204,
+          "bytes": 13,
+          "flags": 6,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8"
+        },
+        ".rodata": {
+          "address": 4210688,
+          "bytes": 12,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "259ae6c0655aa5d7aefd5f37d0fc8c0bb2884e95c583e39090396a68c14738e0"
+        },
+        ".bolt.org.eh_frame_hdr": {
+          "address": 4210700,
+          "bytes": 1076,
+          "flags": 2,
+          "alignment": 4,
+          "type": 1,
+          "sha256": "2e9cfefd5c1c09f90212b0f37a604066bb2d1ec7eaaddc0305e03a842af7c102"
+        },
+        ".bolt.org.eh_frame": {
+          "address": 4211776,
+          "bytes": 2744,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "795e04055ed61027a046f73971769bcd12a0f1300ece9d05278845decc7f6b01"
+        },
+        ".init_array": {
+          "address": 4218360,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 14,
+          "sha256": "80890d1a57e859519683be6299d97e38284d19ce479e99113a1b7ff9debe58f7"
+        },
+        ".fini_array": {
+          "address": 4218368,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 8,
+          "type": 15,
+          "sha256": "a6a993a1ea0cb5d394b3ebae629e78d9b1589a95f6a7f5512717a57f2321f578"
+        },
+        ".dynamic": {
+          "address": 4218376,
+          "bytes": 464,
+          "flags": 3,
+          "alignment": 8,
+          "type": 6,
+          "sha256": "7998079d215165bc1c83c663a681fd005e63c24515b5490c35e47dd5f733c3b3"
+        },
+        ".got": {
+          "address": 4218840,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".got.plt": {
+          "address": 4218856,
+          "bytes": 40,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "fd438697c2f9a1d5107bc2fdd11bf49abb1876ce0261bdcd2440b0329d757c43"
+        },
+        ".data": {
+          "address": 4218896,
+          "bytes": 16,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+        },
+        ".tm_clone_table": {
+          "address": 4218912,
+          "bytes": 0,
+          "flags": 3,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".bss": {
+          "address": 4218912,
+          "bytes": 8,
+          "flags": 3,
+          "alignment": 1,
+          "type": 8,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        ".text": {
+          "address": 8388608,
+          "bytes": 7558,
+          "flags": 6,
+          "alignment": 2097152,
+          "type": 1,
+          "sha256": "358283fb0a6a3208c8b3c83c130b45a513652b71211f6b4bc687c2ad931e8760"
+        },
+        ".eh_frame_hdr": {
+          "address": 10491200,
+          "bytes": 2124,
+          "flags": 2,
+          "alignment": 1,
+          "type": 1,
+          "sha256": "5d586b172e51f45448bbc0e5d498e528fdeafb1e30995b3edfc467fb5b57c65f"
+        },
+        ".eh_frame": {
+          "address": 10485760,
+          "bytes": 5440,
+          "flags": 2,
+          "alignment": 8,
+          "type": 1,
+          "sha256": "f73df49352085db5b13de7a60134a7ff38cf141ae5bb67bffa37581ef73e75d1"
+        }
+      },
+      "load_segments": [
+        [
+          1,
+          4,
+          0,
+          4194304,
+          4194304,
+          1352,
+          1352,
+          4096
+        ],
+        [
+          1,
+          5,
+          4096,
+          4198400,
+          4198400,
+          9817,
+          9817,
+          4096
+        ],
+        [
+          1,
+          4,
+          16384,
+          4210688,
+          4210688,
+          3832,
+          3832,
+          4096
+        ],
+        [
+          1,
+          6,
+          24056,
+          4218360,
+          4218360,
+          552,
+          560,
+          4096
+        ],
+        [
+          1,
+          5,
+          2097152,
+          6291456,
+          6291456,
+          4201868,
+          4201868,
+          2097152
+        ]
+      ]
+    },
+    "executable_section_bytes": 17322,
+    "leaf_count": 128,
+    "leaf_span_bytes": 7176,
+    "leaves": {
+      "leaf_0085": {
+        "address": 8394688,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0048": {
+        "address": 8389280,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0089": {
+        "address": 8394496,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0083": {
+        "address": 8394784,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0046": {
+        "address": 8389376,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0087": {
+        "address": 8394592,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0070": {
+        "address": 8395408,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0035": {
+        "address": 8389904,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0033": {
+        "address": 8390000,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0031": {
+        "address": 8390096,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0117": {
+        "address": 8393152,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0119": {
+        "address": 8393056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0115": {
+        "address": 8393248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0109": {
+        "address": 8393536,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0111": {
+        "address": 8393440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0113": {
+        "address": 8393344,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0091": {
+        "address": 8394400,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0056": {
+        "address": 8388896,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0095": {
+        "address": 8394208,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0054": {
+        "address": 8388992,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0019": {
+        "address": 8390672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0093": {
+        "address": 8394304,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0058": {
+        "address": 8388800,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0081": {
+        "address": 8394880,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0044": {
+        "address": 8389472,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0042": {
+        "address": 8389568,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0040": {
+        "address": 8389664,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0101": {
+        "address": 8393920,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0103": {
+        "address": 8393824,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0107": {
+        "address": 8393632,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0105": {
+        "address": 8393728,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0097": {
+        "address": 8394112,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0067": {
+        "address": 8395552,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0065": {
+        "address": 8395648,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0028": {
+        "address": 8390240,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0069": {
+        "address": 8395456,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0052": {
+        "address": 8389088,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0017": {
+        "address": 8390768,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0050": {
+        "address": 8389184,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0015": {
+        "address": 8390864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0013": {
+        "address": 8390960,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0011": {
+        "address": 8391056,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0099": {
+        "address": 8394016,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0009": {
+        "address": 8391152,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0005": {
+        "address": 8391344,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0003": {
+        "address": 8391440,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0007": {
+        "address": 8391248,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0001": {
+        "address": 8391536,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0034": {
+        "address": 8389952,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0073": {
+        "address": 8395264,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0038": {
+        "address": 8389760,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0071": {
+        "address": 8395360,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0036": {
+        "address": 8389856,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0077": {
+        "address": 8395072,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0075": {
+        "address": 8395168,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0063": {
+        "address": 8395744,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0026": {
+        "address": 8390336,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0061": {
+        "address": 8388656,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0024": {
+        "address": 8390432,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0022": {
+        "address": 8390528,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0020": {
+        "address": 8390624,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0123": {
+        "address": 8392864,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0125": {
+        "address": 8392768,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0121": {
+        "address": 8392960,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0127": {
+        "address": 8392672,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0079": {
+        "address": 8394976,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0080": {
+        "address": 8394928,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0043": {
+        "address": 8389520,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0084": {
+        "address": 8394736,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0047": {
+        "address": 8389328,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0082": {
+        "address": 8394832,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0045": {
+        "address": 8389424,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0088": {
+        "address": 8394544,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0086": {
+        "address": 8394640,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0049": {
+        "address": 8389232,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0032": {
+        "address": 8390048,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0030": {
+        "address": 8390144,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0114": {
+        "address": 8393296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0116": {
+        "address": 8393200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0112": {
+        "address": 8393392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0110": {
+        "address": 8393488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0118": {
+        "address": 8393104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0051": {
+        "address": 8389136,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0016": {
+        "address": 8390816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0090": {
+        "address": 8394448,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0055": {
+        "address": 8388944,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0053": {
+        "address": 8389040,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0018": {
+        "address": 8390720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0094": {
+        "address": 8394256,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0059": {
+        "address": 8388752,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0092": {
+        "address": 8394352,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0057": {
+        "address": 8388848,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0041": {
+        "address": 8389616,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0104": {
+        "address": 8393776,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0106": {
+        "address": 8393680,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0108": {
+        "address": 8393584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0102": {
+        "address": 8393872,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0100": {
+        "address": 8393968,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0098": {
+        "address": 8394064,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0096": {
+        "address": 8394160,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0062": {
+        "address": 8388608,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0025": {
+        "address": 8390384,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0066": {
+        "address": 8395600,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0029": {
+        "address": 8390192,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0064": {
+        "address": 8395696,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0027": {
+        "address": 8390288,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0068": {
+        "address": 8395504,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0014": {
+        "address": 8390912,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0012": {
+        "address": 8391008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0010": {
+        "address": 8391104,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0008": {
+        "address": 8391200,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0006": {
+        "address": 8391296,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0004": {
+        "address": 8391392,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0000": {
+        "address": 8391584,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0002": {
+        "address": 8391488,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0074": {
+        "address": 8395216,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0039": {
+        "address": 8389712,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0078": {
+        "address": 8395024,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0072": {
+        "address": 8395312,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0037": {
+        "address": 8389808,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0076": {
+        "address": 8395120,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0060": {
+        "address": 8388704,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0023": {
+        "address": 8390480,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0021": {
+        "address": 8390576,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0126": {
+        "address": 8392720,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0124": {
+        "address": 8392816,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0120": {
+        "address": 8393008,
+        "bytes": 40,
+        "section": ".text"
+      },
+      "leaf_0122": {
+        "address": 8392912,
+        "bytes": 40,
+        "section": ".text"
+      }
+    }
+  }
+}
