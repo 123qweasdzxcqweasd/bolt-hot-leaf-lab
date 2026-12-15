@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/facebook/zstd.git",
+  "version": "v1.5.7",
+  "revision": "f8745da6ff1ad1e7bab384bd1f9d742439278e99",
+  "input_provenance": "Deterministically generated structured and binary data; not a production corpus"
+}

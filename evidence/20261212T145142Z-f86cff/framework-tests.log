@@ -1,0 +1,21 @@
+test_balanced_blocks_raw_data_and_correctness_only_cases (test_measure.MeasurementTests.test_balanced_blocks_raw_data_and_correctness_only_cases) ... ok
+test_nonzero_exit_is_rejected_even_with_matching_output (test_measure.MeasurementTests.test_nonzero_exit_is_rejected_even_with_matching_output) ... ok
+test_output_mismatch_never_produces_success_summary (test_measure.MeasurementTests.test_output_mismatch_never_produces_success_summary) ... ok
+test_paired_interval_retains_direction (test_measure.MeasurementTests.test_paired_interval_retains_direction) ... ok
+test_timeout_invalidates_run (test_measure.MeasurementTests.test_timeout_invalidates_run) ... ok
+test_failed_build_stops_before_running_and_preserves_failure_archive (test_runner.RunnerFailureTests.test_failed_build_stops_before_running_and_preserves_failure_archive) ... controlled build failure
+ok
+test_unsupported_architecture_rejected_before_any_experiment (test_runner.RunnerFailureTests.test_unsupported_architecture_rejected_before_any_experiment) ... ok
+test_zero_exit_without_real_completion_cannot_claim_success (test_runner.RunnerFailureTests.test_zero_exit_without_real_completion_cannot_claim_success) ... Experiment returned without completed.json: /tmp/tmpmposqob7/runs/run-20261212T145143Z-ae4d18/micro
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.801s
+
+OK
+
+Results directory: /tmp/tmprhh1jf3_/runs/all-20261212T145143Z-8de613
+Results archive: /tmp/tmprhh1jf3_/runs/all-20261212T145143Z-8de613.zip
+
+Results directory: /tmp/tmpmposqob7/runs/run-20261212T145143Z-ae4d18
+Results archive: /tmp/tmpmposqob7/runs/run-20261212T145143Z-ae4d18.zip

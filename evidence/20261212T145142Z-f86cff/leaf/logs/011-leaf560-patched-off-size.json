@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261212T145142Z-f86cff/leaf/leaf560/patched-off"
+  ],
+  "returncode": 0,
+  "seconds": 0.0016176480000007487
+}

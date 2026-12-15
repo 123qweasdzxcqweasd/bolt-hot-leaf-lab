@@ -1,0 +1,6 @@
+{
+  "expected": "changed",
+  "packed_functions": 556,
+  "allocated_images_identical": false,
+  "audit": "hot-leaf-pack groups=2 packed=556"
+}

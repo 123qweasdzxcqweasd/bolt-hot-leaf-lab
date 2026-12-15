@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/opt/bolt/bin/llvm-bolt",
+    "--help-hidden"
+  ],
+  "returncode": 0,
+  "seconds": 0.0052455130000055306
+}

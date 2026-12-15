@@ -1,0 +1,8 @@
+.git
+__pycache__
+**/__pycache__
+build
+runs
+evidence
+*.zip
+SHA256SUMS.txt

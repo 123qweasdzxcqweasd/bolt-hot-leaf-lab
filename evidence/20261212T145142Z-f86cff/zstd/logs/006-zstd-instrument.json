@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/bolt-upstream/bin/llvm-bolt",
+    "/results/20261212T145142Z-f86cff/zstd/zstd/original",
+    "-instrument",
+    "-instrumentation-file=/results/20261212T145142Z-f86cff/zstd/zstd/training.fdata",
+    "-instrumentation-binpath=/results/20261212T145142Z-f86cff/zstd/zstd/instrumented",
+    "-instrumentation-file-append-pid=0",
+    "-instrumentation-sleep-time=0",
+    "-o",
+    "/results/20261212T145142Z-f86cff/zstd/zstd/instrumented"
+  ],
+  "returncode": 0,
+  "seconds": 0.791298201999993
+}

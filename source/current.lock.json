@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/llvm/llvm-project.git",
+  "revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+  "commit_time": "2026-12-11T18:34:23Z",
+  "subject": "[mlir][linalg] Mask the insert_slice write with the slice sizes (#247262)",
+  "observed_date": "2026-12-12",
+  "target": "X86",
+  "build_type": "Release",
+  "assertions": true
+}

@@ -1,0 +1,333 @@
+diff --git a/bolt/include/bolt/Passes/HotLeafPacking.h b/bolt/include/bolt/Passes/HotLeafPacking.h
+new file mode 100644
+index 0000000..b6aa8ca
+--- /dev/null
++++ b/bolt/include/bolt/Passes/HotLeafPacking.h
+@@ -0,0 +1,68 @@
++//===- HotLeafPacking.h - Bounded hot leaf function packing -------*- C++ -*-===//
++// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++
++#ifndef BOLT_PASSES_HOTLEAFPACKING_H
++#define BOLT_PASSES_HOTLEAFPACKING_H
++
++#include "llvm/ADT/ArrayRef.h"
++#include <algorithm>
++#include <cstdint>
++#include <limits>
++
++namespace llvm::bolt {
++
++struct HotLeafPackingCandidate {
++  uint64_t Size;
++  uint64_t Count;
++  uint16_t Alignment;
++  uint16_t MaxPadding;
++};
++
++/// Return a conservative local padding saving, or zero to reject the run.
++/// Keep 64-byte anchors at both ends; only interior entries become 16-aligned.
++/// Check every possible incoming residue rather than assuming a section base.
++/// The model excludes inter-function padding, branches, calls and islands;
++/// callers must establish these preconditions before constructing a run.
++inline uint64_t hotLeafPackingSavings(
++    ArrayRef<HotLeafPackingCandidate> Run, unsigned MinRun = 32,
++    uint64_t MinCount = 1000, unsigned MinSavingPercent = 10) {
++  if (MinRun < 3 || Run.size() < MinRun || !MinCount ||
++      !MinSavingPercent || MinSavingPercent > 100 ||
++      Run.size() > (std::numeric_limits<uint64_t>::max() - 128) / 12800)
++    return 0;
++  uint64_t SmallestCount = std::numeric_limits<uint64_t>::max();
++  uint64_t LargestCount = 0;
++  for (const auto &C : Run) {
++    if (C.Size < 33 || C.Size > 48 || C.Count < MinCount ||
++        C.Alignment != 64 || C.MaxPadding != 32)
++      return 0;
++    SmallestCount = std::min(SmallestCount, C.Count);
++    LargestCount = std::max(LargestCount, C.Count);
++  }
++  // ceil(LargestCount / 4), without multiplying profile counts or overflowing.
++  if (SmallestCount < LargestCount / 4 + (LargestCount % 4 != 0))
++    return 0;
++
++  uint64_t GuaranteedSaving = std::numeric_limits<uint64_t>::max();
++  for (uint64_t Residue = 0; Residue != 64; ++Residue) {
++    uint64_t Baseline = Residue, Packed = Residue;
++    for (size_t I = 0; I != Run.size(); ++I) {
++      const auto &C = Run[I];
++      const uint64_t Pad = (-Baseline) & 63;
++      Baseline += (Pad <= C.MaxPadding ? Pad : 0) + C.Size;
++      const bool Anchor = I == 0 || I + 1 == Run.size();
++      Packed += ((-Packed) & (Anchor ? 63 : 15)) + C.Size;
++    }
++    // Do not perturb the following 64-byte alignment residue in the model.
++    if ((Baseline & 63) != (Packed & 63) || Packed >= Baseline)
++      return 0;
++    const uint64_t Saving = Baseline - Packed;
++    if (Saving * 100 < (Baseline - Residue) * MinSavingPercent)
++      return 0;
++    GuaranteedSaving = std::min(GuaranteedSaving, Saving);
++  }
++  return GuaranteedSaving;
++}
++} // namespace llvm::bolt
++#endif
+diff --git a/bolt/lib/Passes/Aligner.cpp b/bolt/lib/Passes/Aligner.cpp
+index 5ada27c..8c5ac74 100644
+--- a/bolt/lib/Passes/Aligner.cpp
++++ b/bolt/lib/Passes/Aligner.cpp
+@@ -12,11 +12,39 @@
+ 
+ #include "bolt/Passes/Aligner.h"
+ #include "bolt/Core/ParallelUtilities.h"
++#include "bolt/Passes/HotLeafPacking.h"
++#include "llvm/Support/Errc.h"
+ 
+ #define DEBUG_TYPE "bolt-aligner"
+ 
+ using namespace llvm;
+ 
++namespace opts {
++extern cl::OptionCategory BoltOptCategory;
++extern size_t padFunctionBefore(const bolt::BinaryFunction &);
++extern size_t padFunctionAfter(const bolt::BinaryFunction &);
++static cl::opt<bool> PackHotLeafFunctions(
++    "pack-hot-leaf-functions", cl::init(false),
++    cl::desc("pack coherent hot leaf runs with bounded alignment padding"),
++    cl::cat(BoltOptCategory));
++static cl::opt<unsigned> PackHotLeafMinRun(
++    "pack-hot-leaf-min-run", cl::init(32), cl::Hidden,
++    cl::desc("minimum consecutive eligible functions (at least 3)"),
++    cl::cat(BoltOptCategory));
++static cl::opt<uint64_t> PackHotLeafMinCount(
++    "pack-hot-leaf-min-count", cl::init(1000), cl::Hidden,
++    cl::desc("minimum profiled entry count for hot leaf packing"),
++    cl::cat(BoltOptCategory));
++static cl::opt<unsigned> PackHotLeafMinSaving(
++    "pack-hot-leaf-min-saving-pct", cl::init(10), cl::Hidden,
++    cl::desc("minimum modeled padding saving for every entry residue (1..100)"),
++    cl::cat(BoltOptCategory));
++static cl::opt<uint64_t> PackHotLeafMinFootprint(
++    "pack-hot-leaf-min-footprint", cl::init(32768), cl::Hidden,
++    cl::desc("minimum estimated hot leaf footprint before packing (bytes)"),
++    cl::cat(BoltOptCategory));
++} // namespace opts
++
+ namespace llvm {
+ namespace bolt {
+ 
+@@ -111,7 +139,103 @@ void AlignerPass::alignBlocks(BinaryFunction &Function,
+   }
+ }
+ 
++static void packHotLeafFunctions(BinaryContext &BC) {
++  if (!BC.isX86() || !BC.UseCompactAligner || BC.AlignFunctions != 64 ||
++      BC.AlignFunctionsMaxBytes != 32 || BC.AlignBlocks ||
++      BC.PreserveBlocksAlignment) {
++    BC.outs() << "BOLT-INFO: hot-leaf-pack groups=0 packed=0 reason=configuration\n";
++    return;
++  }
++  uint64_t MaxCount = 0;
++  for (const BinaryFunction *BF : BC.getOutputBinaryFunctions())
++    if (BF->hasValidProfile())
++      MaxCount = std::max(MaxCount, BF->getKnownExecutionCount());
++  const uint64_t Cutoff =
++      std::max<uint64_t>(opts::PackHotLeafMinCount, MaxCount / 100);
++  auto Emitter = BC.createIndependentMCCodeEmitter();
++  std::vector<BinaryFunction *> Run;
++  std::vector<HotLeafPackingCandidate> Candidates;
++  std::vector<BinaryFunction *> ToPack, Anchors;
++  std::string RunSection;
++  uint64_t Groups = 0, PackedFunctions = 0, Savings = 0, Eligible = 0;
++  auto Flush = [&]() {
++    const uint64_t Saving = hotLeafPackingSavings(
++        Candidates, opts::PackHotLeafMinRun, Cutoff, opts::PackHotLeafMinSaving);
++    if (Saving) {
++      for (size_t I = 0; I != Run.size(); ++I) {
++        const bool Anchor = I == 0 || I + 1 == Run.size();
++        (Anchor ? Anchors : ToPack).push_back(Run[I]);
++      }
++      ++Groups;
++      PackedFunctions += Run.size() - 2;
++      Savings += Saving;
++    }
++    Run.clear();
++    Candidates.clear();
++  };
++  for (BinaryFunction *BF : BC.getOutputBinaryFunctions()) {
++    bool EligibleFunction =
++        BC.shouldEmit(*BF) && BF->isSimple() && BF->hasValidProfile() &&
++        !BF->isInjected() && BF->hasValidIndex() && !BF->isSplit() &&
++        !BF->hasIslandsInfo() && BF->getLayout().block_size() == 1 &&
++        BF->getKnownExecutionCount() >= Cutoff && BF->getMinAlignment() <= 16 &&
++        !opts::padFunctionBefore(*BF) && !opts::padFunctionAfter(*BF);
++    uint64_t Size = 0;
++    if (EligibleFunction) {
++      const BinaryBasicBlock *BB = *BF->getLayout().blocks().begin();
++      EligibleFunction = !BB->isLandingPad();
++      for (const MCInst &Inst : *BB)
++        if (!BC.MIB->isPseudo(Inst) &&
++            (BC.MIB->isBranch(Inst) || BC.MIB->isCall(Inst))) {
++          EligibleFunction = false;
++          break;
++        }
++      Size = BC.computeCodeSize(BB->begin(), BB->end(), Emitter.MCE.get());
++      EligibleFunction &= Size >= 33 && Size <= 48;
++    }
++    if (!EligibleFunction) {
++      Flush();
++      continue;
++    }
++    const std::string Section = BF->getCodeSectionName().str().str();
++    if (!Run.empty() && RunSection != Section)
++      Flush();
++    RunSection = Section;
++    ++Eligible;
++    Run.push_back(BF);
++    Candidates.push_back({Size, BF->getKnownExecutionCount(), BF->getAlignment(),
++                          BF->getMaxAlignmentBytes()});
++  }
++  Flush();
++  // A 33..48-byte leaf normally consumes a 64-byte slot under compact
++  // alignment. Avoid applying a density trade-off to a small working set.
++  const uint64_t Budget = opts::PackHotLeafMinFootprint;
++  if (Eligible < Budget / 64 + (Budget % 64 != 0)) {
++    BC.outs() << "BOLT-INFO: hot-leaf-pack groups=0 packed=0 eligible="
++              << Eligible << " reason=footprint\n";
++    return;
++  }
++  for (BinaryFunction *BF : Anchors) {
++    BF->setAlignment(64);
++    BF->setMaxAlignmentBytes(63);
++  }
++  for (BinaryFunction *BF : ToPack) {
++    BF->setAlignment(16);
++    BF->setMaxAlignmentBytes(15);
++  }
++  BC.outs() << "BOLT-INFO: hot-leaf-pack groups=" << Groups
++            << " packed=" << PackedFunctions << " eligible=" << Eligible
++            << " guaranteed-local-padding-saving=" << Savings
++            << " cutoff=" << Cutoff << '\n';
++}
++
+ Error AlignerPass::runOnFunctions(BinaryContext &BC) {
++  if (opts::PackHotLeafFunctions &&
++      (opts::PackHotLeafMinRun < 3 || !opts::PackHotLeafMinCount ||
++       !opts::PackHotLeafMinFootprint ||
++       !opts::PackHotLeafMinSaving || opts::PackHotLeafMinSaving > 100))
++    return createStringError(errc::invalid_argument,
++                             "invalid hot leaf packing thresholds");
+   if (!BC.HasRelocations)
+     return Error::success();
+ 
+@@ -159,6 +283,9 @@ Error AlignerPass::runOnFunctions(BinaryContext &BC) {
+       BC, ParallelUtilities::SchedulingPolicy::SP_TRIVIAL, WorkFun,
+       ParallelUtilities::PredicateTy(nullptr), "AlignerPass");
+ 
++  if (opts::PackHotLeafFunctions)
++    packHotLeafFunctions(BC);
++
+   LLVM_DEBUG(
+     dbgs() << "BOLT-DEBUG: max bytes per basic block alignment distribution:\n";
+     for (unsigned I = 1; I < AlignHistogram.size(); ++I)
+diff --git a/bolt/unittests/Passes/CMakeLists.txt b/bolt/unittests/Passes/CMakeLists.txt
+index bd373cd..49229b0 100644
+--- a/bolt/unittests/Passes/CMakeLists.txt
++++ b/bolt/unittests/Passes/CMakeLists.txt
+@@ -6,6 +6,7 @@ set(LLVM_LINK_COMPONENTS
+   )
+ 
+ add_bolt_unittest(PassTests
++  HotLeafPacking.cpp
+   LivenessAnalysis.cpp
+   PointerAuthCFIFixup.cpp
+ 
+diff --git a/bolt/unittests/Passes/HotLeafPacking.cpp b/bolt/unittests/Passes/HotLeafPacking.cpp
+new file mode 100644
+index 0000000..74f25f5
+--- /dev/null
++++ b/bolt/unittests/Passes/HotLeafPacking.cpp
+@@ -0,0 +1,83 @@
++// Part of the LLVM Project, under the Apache License v2.0 with LLVM Exceptions.
++// SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
++#include "bolt/Passes/HotLeafPacking.h"
++#include "gtest/gtest.h"
++#include <random>
++#include <vector>
++using namespace llvm::bolt;
++
++static std::vector<HotLeafPackingCandidate> hotRun(unsigned N = 32,
++                                                 uint64_t Size = 38) {
++  return std::vector<HotLeafPackingCandidate>(N, {Size, 5000, 64, 32});
++}
++TEST(HotLeafPacking, HotDenseRun) {
++  const uint64_t Saving = hotLeafPackingSavings(hotRun());
++  EXPECT_GE(Saving, 256u);
++  EXPECT_EQ(Saving % 64, 0u);
++}
++TEST(HotLeafPacking, RejectSmallAndColdRuns) {
++  EXPECT_EQ(hotLeafPackingSavings(hotRun(31)), 0u);
++  auto Run = hotRun();
++  Run[17].Count = 999;
++  EXPECT_EQ(hotLeafPackingSavings(Run), 0u);
++}
++TEST(HotLeafPacking, ProfileCoherenceBoundary) {
++  auto Run = hotRun();
++  Run[4].Count = 20000;
++  EXPECT_GT(hotLeafPackingSavings(Run), 0u);
++  Run[4].Count = 20001;
++  EXPECT_EQ(hotLeafPackingSavings(Run), 0u);
++}
++TEST(HotLeafPacking, ExtremeCountsDoNotOverflow) {
++  auto Run = hotRun();
++  for (auto &C : Run)
++    C.Count = std::numeric_limits<uint64_t>::max();
++  EXPECT_GT(hotLeafPackingSavings(Run), 0u);
++  Run[5].Count /= 5;
++  EXPECT_EQ(hotLeafPackingSavings(Run), 0u);
++}
++TEST(HotLeafPacking, RejectNoSavingAndInvalidGeometry) {
++  EXPECT_EQ(hotLeafPackingSavings(hotRun(32, 64)), 0u);
++  auto Run = hotRun();
++  Run[1].Alignment = 32;
++  EXPECT_EQ(hotLeafPackingSavings(Run), 0u);
++  Run = hotRun();
++  Run[1].Size = 65;
++  EXPECT_EQ(hotLeafPackingSavings(Run), 0u);
++}
++TEST(HotLeafPacking, InvalidThresholds) {
++  const auto Run = hotRun();
++  EXPECT_EQ(hotLeafPackingSavings(Run, 1), 0u);
++  EXPECT_EQ(hotLeafPackingSavings(Run, 32, 0), 0u);
++  EXPECT_EQ(hotLeafPackingSavings(Run, 32, 1000, 0), 0u);
++  EXPECT_EQ(hotLeafPackingSavings(Run, 32, 1000, 101), 0u);
++}
++TEST(HotLeafPacking, SelectedRunsRespectEveryIncomingOffset) {
++  std::mt19937 RNG(20261212);
++  unsigned Selected = 0;
++  for (unsigned Trial = 0; Trial != 100; ++Trial) {
++    auto Run = hotRun(32 + RNG() % 64);
++    for (auto &C : Run)
++      C.Size = 33 + RNG() % 16;
++    const uint64_t Bound = hotLeafPackingSavings(Run);
++    if (!Bound)
++      continue;
++    ++Selected;
++    // An independent division-based oracle checks the promised bound and
++    // boundary residue, not just one favored aligned starting address.
++    for (uint64_t Start = 0; Start != 64; ++Start) {
++      uint64_t Original = Start, New = Start;
++      for (size_t I = 0; I != Run.size(); ++I) {
++        const auto &C = Run[I];
++        const uint64_t Next = ((Original + 63) / 64) * 64;
++        Original = (Next - Original <= C.MaxPadding ? Next : Original) + C.Size;
++        const uint64_t A = I == 0 || I + 1 == Run.size() ? 64 : 16;
++        New = ((New + A - 1) / A) * A + C.Size;
++      }
++      ASSERT_GE(Original, New);
++      EXPECT_GE(Original - New, Bound);
++      EXPECT_EQ(Original % 64, New % 64);
++    }
++  }
++  EXPECT_GT(Selected, 90u);
++}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261212T145142Z-f86cff/leaf/leaf560/baseline"
+  ],
+  "returncode": 0,
+  "seconds": 0.006616099000000375
+}

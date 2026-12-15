@@ -1,0 +1,70 @@
+{
+  "status": "validated-local-offline",
+  "scope": "ai-assisted-research-implementation",
+  "optimization_implemented": true,
+  "academic_originality_certified": false,
+  "other_computer_tested": false,
+  "packaged_at_utc": "2026-12-11T20:01:03.750013+00:00",
+  "source": {
+    "repository": "https://github.com/llvm/llvm-project.git",
+    "revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+    "commit_time": "2026-12-11T18:34:23Z",
+    "subject": "[mlir][linalg] Mask the insert_slice write with the slice sizes (#247262)",
+    "observed_date": "2026-12-12",
+    "target": "X86",
+    "build_type": "Release",
+    "assertions": true
+  },
+  "patch": {
+    "base_revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+    "patch_sha256": "eb8f87aefe167f2099765b81c6720c97e9fbf829513dfae5fe9d5a4ad8c01a84",
+    "bytes": 13013,
+    "new_option": "--pack-hot-leaf-functions",
+    "ai_assisted_design_and_implementation": true,
+    "academic_originality_certified": false
+  },
+  "image": {
+    "tag": "bolt-course:hot-leaf-20261212",
+    "producer_local_id": "sha256:67fe57d0db17f83549df23a5fb6ef92732c4e662aaa62d2443e2090529e34cc9",
+    "platform": "linux/amd64",
+    "docker_reported_size_bytes": 1077050892,
+    "archive_bytes": 286203926,
+    "archive_sha256": "776bbdbe4fb044033f3533e26a6569164127ac2f354f3cbe1783b832e31773d3"
+  },
+  "verification": {
+    "formal_results": [
+      "results\\bolt-experiment-20261211T195320-9472\\20261211T195321Z-de0097"
+    ],
+    "cpp_policy_tests": 7,
+    "framework_tests_per_run": 8,
+    "upstream_and_patched": {
+      "upstream": {
+        "discovered": 825,
+        "passed": 533,
+        "summary": "'long unsigned int'} [-Wsign-compare]\n  908 |     if (Info.PayloadSize + 4 <= Data.size()) {\n      |         ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\n[2310/2328] Building CXX object tools/llvm-objcopy/CMakeFiles/llvm-objcopy.dir/ObjcopyOptions.cpp.o\n[2311/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/SourcePrinter.cpp.o\n[2312/2328] Linking CXX executable bin/llvm-objcopy\n[2313/2328] Generating ../../bin/llvm-strip\n[2314/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/WasmDump.cpp.o\n[2315/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/OffloadDump.cpp.o\n[2316/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/llvm-objdump-driver.cpp.o\n[2317/2328] Building Opts.inc...\n[2318/2328] Building Opts.inc...\n[2319/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/ELFDump.cpp.o\n[2320/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/XCOFFDump.cpp.o\n[2321/2328] Building CXX object tools/yaml2obj/CMakeFiles/yaml2obj.dir/yaml2obj.cpp.o\n[2322/2328] Linking CXX executable bin/yaml2obj\n[2323/2328] Building CXX object tools/llvm-strings/CMakeFiles/llvm-strings.dir/llvm-strings.cpp.o\n[2324/2328] Linking CXX executable bin/llvm-strings\n[2325/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/llvm-objdump.cpp.o\n[2326/2328] Building CXX object tools/llvm-objdump/CMakeFiles/llvm-objdump.dir/MachODump.cpp.o\n[2327/2328] Linking CXX executable bin/llvm-objdump\n[2327/2328] Running the BOLT regression tests\nllvm-lit: /src/llvm/utils/lit/lit/llvm/config.py:580: note: using clang: /usr/local/bin/clang\nllvm-lit: /src/llvm/utils/lit/lit/llvm/config.py:580: note: using ld.lld: /usr/bin/ld.lld-24\n-- Testing: 805 tests, 8 workers --\nTesting:  0.. 10.. 20.. 30.. 40.. 50.. 60.. 70.. 80.. 90.. \n\nTesting Time: 11.21s\n\nTotal Discovered Tests: 825\n  Unsupported      : 291 (35.27%)\n  Passed           : 533 (64.61%)\n  Expectedly Failed:   1 (0.12%)\n"
+      },
+      "patched": {
+        "discovered": 832,
+        "passed": 540,
+        "summary": "ilding with -fPIC\nPrecompiled headers are disabled by default with GCC. Pass -DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF to override.\n-- Precompiled headers disabled.\n-- Targeting X86\n-- Targeting X86 in llvm-bolt\n-- Building BOLT runtime libraries for x86_64\n-- Registering ExampleIRTransforms as a pass plugin (static build: OFF)\n-- Registering Bye as a pass plugin (static build: OFF)\n-- Failed to find LLVM FileCheck\n-- Google Benchmark version: v1.9.5, normalized to 1.9.5\nCMake Warning at /src/third-party/benchmark/CMakeLists.txt:329 (message):\n  Using std::regex with exceptions disabled is not fully supported\n\n\n-- Configuring done (8.5s)\n-- Generating done (4.1s)\n-- Build files have been written to: /build\n[1/14] Performing build step for 'bolt_rt'\nninja: no work to do.\n[2/14] No install step for 'bolt_rt'\n[3/14] Completed 'bolt_rt'\n[4/14] Building CXX object tools/llvm-config/CMakeFiles/llvm-config.dir/llvm-config.cpp.o\n[5/14] Linking CXX executable bin/llvm-config\n[6/14] Building CXX object tools/bolt/unittests/Passes/CMakeFiles/PassTests.dir/HotLeafPacking.cpp.o\n[7/14] Building CXX object tools/bolt/lib/Passes/CMakeFiles/LLVMBOLTPasses.dir/Aligner.cpp.o\n[8/14] Linking CXX static library lib/libLLVMBOLTPasses.a\n[9/14] Linking CXX executable bin/llvm-bolt\n[10/14] Linking CXX executable bin/llvm-bolt-heatmap\n[11/14] Linking CXX executable bin/llvm-bolt-binary-analysis\n[12/14] Linking CXX executable tools/bolt/unittests/Core/CoreTests\n[13/14] Linking CXX executable tools/bolt/unittests/Passes/PassTests\n[13/14] Running the BOLT regression tests\nllvm-lit: /src/llvm/utils/lit/lit/llvm/config.py:580: note: using clang: /usr/local/bin/clang\nllvm-lit: /src/llvm/utils/lit/lit/llvm/config.py:580: note: using ld.lld: /usr/bin/ld.lld-24\n-- Testing: 812 tests, 8 workers --\nTesting:  0.. 10.. 20.. 30.. 40.. 50.. 60.. 70.. 80.. 90..\n\nTesting Time: 11.78s\n\nTotal Discovered Tests: 832\n  Unsupported      : 291 (34.98%)\n  Passed           : 540 (64.90%)\n  Expectedly Failed:   1 (0.12%)\n"
+      }
+    },
+    "offline_container_network": "none",
+    "archive_export_load": "passed"
+  },
+  "target_hardware": {
+    "source": "user screenshot",
+    "cpu": "Intel Core i5-12500H",
+    "cores": 12,
+    "logical_processors": 16,
+    "ram_gib": 15.7,
+    "c_free_gib": 36.5,
+    "d_free_gib": 88.1,
+    "hypervisor_present": true
+  },
+  "limits": [
+    "AI-designed reference implementation; course originality requirements are not certified.",
+    "Performance is host-dependent.",
+    "The synthetic positive is constructed; no production workload speedup is claimed without measurement."
+  ]
+}

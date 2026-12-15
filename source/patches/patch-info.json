@@ -1,0 +1,8 @@
+{
+  "base_revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+  "patch_sha256": "eb8f87aefe167f2099765b81c6720c97e9fbf829513dfae5fe9d5a4ad8c01a84",
+  "bytes": 13013,
+  "new_option": "--pack-hot-leaf-functions",
+  "ai_assisted_design_and_implementation": true,
+  "academic_originality_certified": false
+}

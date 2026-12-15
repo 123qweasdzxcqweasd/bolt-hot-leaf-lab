@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261212T145142Z-f86cff/leaf/low-profile/patched-on"
+  ],
+  "returncode": 0,
+  "seconds": 0.0017289120000043567
+}

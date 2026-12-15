@@ -1,0 +1,4 @@
+[
+  "/opt/bolt/bin/llvm-bolt",
+  "--help-hidden"
+]

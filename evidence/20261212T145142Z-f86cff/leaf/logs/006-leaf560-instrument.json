@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/bolt-upstream/bin/llvm-bolt",
+    "/results/20261212T145142Z-f86cff/leaf/leaf560/original",
+    "-instrument",
+    "-instrumentation-file=/results/20261212T145142Z-f86cff/leaf/leaf560/training.fdata",
+    "-instrumentation-binpath=/results/20261212T145142Z-f86cff/leaf/leaf560/instrumented",
+    "-instrumentation-file-append-pid=0",
+    "-instrumentation-sleep-time=0",
+    "-o",
+    "/results/20261212T145142Z-f86cff/leaf/leaf560/instrumented"
+  ],
+  "returncode": 0,
+  "seconds": 0.061019885999999524
+}

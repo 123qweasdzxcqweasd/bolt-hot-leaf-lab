@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/usr/bin/readelf",
+    "-W",
+    "-S",
+    "/results/20261212T145142Z-f86cff/leaf/low-profile/original"
+  ],
+  "returncode": 0,
+  "seconds": 0.002057659000001877
+}

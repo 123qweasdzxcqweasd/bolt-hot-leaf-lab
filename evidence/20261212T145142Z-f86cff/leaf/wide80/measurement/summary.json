@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "metadata": {
+    "rounds": 15,
+    "warmups": 2,
+    "random_seed": 20261117,
+    "cpu": 0,
+    "binary_files": {
+      "original": {
+        "path": "/results/20261212T145142Z-f86cff/leaf/wide80/original",
+        "sha256": "e7643ad8f028916088158f51d04af53b34663f73ca354dfeadcc866e096e48c5",
+        "file_bytes": 55016
+      },
+      "baseline": {
+        "path": "/results/20261212T145142Z-f86cff/leaf/wide80/baseline",
+        "sha256": "aa59fdfc250d5a7416296348689912dc6e6c2373e766521a88b21df43c6292df",
+        "file_bytes": 6304480
+      },
+      "patched-off": {
+        "path": "/results/20261212T145142Z-f86cff/leaf/wide80/patched-off",
+        "sha256": "72621f1fefb5e3ec16bd400bc28d61f1759e832d4fd52361461d5084dd6b3a34",
+        "file_bytes": 6304464
+      },
+      "patched-on": {
+        "path": "/results/20261212T145142Z-f86cff/leaf/wide80/patched-on",
+        "sha256": "c0910e3d84e1016c138542ed4f2c92edd2bf2c38820d74d079ccc8e29e0448b7",
+        "file_bytes": 6304496
+      },
+      "global-align16": {
+        "path": "/results/20261212T145142Z-f86cff/leaf/wide80/global-align16",
+        "sha256": "5b4484f96092d95c524237a619ecee39b04df27f8f9b71f039323f55d5120de3",
+        "file_bytes": 6304496
+      }
+    }
+  },
+  "results": [
+    {
+      "case": "wide80-eval",
+      "role": "outside-size-guard",
+      "correctness": "passed",
+      "timed": true,
+      "variants": {
+        "original": {
+          "median_seconds": 0.134797587,
+          "min_seconds": 0.128273911,
+          "max_seconds": 0.1624811,
+          "coefficient_of_variation": 0.0726759903730813,
+          "speedup_median_paired_ratio": 0.9940541144021093,
+          "speedup_bootstrap_95_ci": [
+            0.9754978825229519,
+            1.0136651752271018
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "baseline": {
+          "median_seconds": 0.133791554,
+          "min_seconds": 0.127511209,
+          "max_seconds": 0.158499969,
+          "coefficient_of_variation": 0.06278395215043829,
+          "speedup_median_paired_ratio": 1.0,
+          "speedup_bootstrap_95_ci": [
+            1.0,
+            1.0
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-off": {
+          "median_seconds": 0.134614338,
+          "min_seconds": 0.127277427,
+          "max_seconds": 0.188216789,
+          "coefficient_of_variation": 0.11539569742976341,
+          "speedup_median_paired_ratio": 0.9992805890594679,
+          "speedup_bootstrap_95_ci": [
+            0.9809748887302672,
+            1.0168749884568282
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "patched-on": {
+          "median_seconds": 0.133659948,
+          "min_seconds": 0.127691972,
+          "max_seconds": 0.185760384,
+          "coefficient_of_variation": 0.13801085753252432,
+          "speedup_median_paired_ratio": 0.9968761487755435,
+          "speedup_bootstrap_95_ci": [
+            0.932494482879914,
+            1.0082720639600604
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        },
+        "global-align16": {
+          "median_seconds": 0.135615614,
+          "min_seconds": 0.127662753,
+          "max_seconds": 0.157165105,
+          "coefficient_of_variation": 0.05706692773059545,
+          "speedup_median_paired_ratio": 0.9954375090354786,
+          "speedup_bootstrap_95_ci": [
+            0.9831557728755749,
+            1.020010794237975
+          ],
+          "timing_reference": "baseline",
+          "short_run_warning": false
+        }
+      }
+    },
+    {
+      "case": "wide80-tiny",
+      "correctness": "passed",
+      "timed": false
+    }
+  ],
+  "interpretation": "Speedup > 1 means faster than timing_reference. This is not proof of universal non-regression. PMU counters are not measured by this script."
+}

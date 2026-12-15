@@ -1,0 +1,9 @@
+{
+  "command": [
+    "size",
+    "-A",
+    "/results/20261212T145142Z-f86cff/zstd/zstd/patched-off"
+  ],
+  "returncode": 0,
+  "seconds": 0.0016708269999980985
+}

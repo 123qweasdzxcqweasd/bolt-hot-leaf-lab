@@ -1,0 +1,19 @@
+{
+  "dispatch": {
+    "source": "workloads/dispatch.c",
+    "train_args": ["5000000", "1", "hot"],
+    "cases": [
+      {"name": "dispatch-hot", "args": ["50000000", "7", "hot"], "role": "diagnostic-candidate"},
+      {"name": "dispatch-uniform", "args": ["50000000", "2027", "uniform"], "role": "distribution-shift"},
+      {"name": "dispatch-tiny", "args": ["10", "17", "hot"], "role": "correctness-only", "timed": false}
+    ]
+  },
+  "stream": {
+    "source": "workloads/stream.c",
+    "train_args": ["1048576", "4", "1"],
+    "cases": [
+      {"name": "stream-64mb", "args": ["16777216", "40", "7"], "role": "negative-candidate"},
+      {"name": "stream-tiny", "args": ["1", "2", "17"], "role": "correctness-only", "timed": false}
+    ]
+  }
+}

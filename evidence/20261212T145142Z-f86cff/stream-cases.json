@@ -1,0 +1,32 @@
+{
+  "stream": {
+    "train_args": [
+      "1048576",
+      "4",
+      "1"
+    ],
+    "cases": [
+      {
+        "name": "stream-64mb",
+        "args": [
+          "16777216",
+          "40",
+          "7"
+        ],
+        "role": "negative-candidate"
+      },
+      {
+        "name": "stream-tiny",
+        "args": [
+          "1",
+          "2",
+          "17"
+        ],
+        "role": "correctness-only",
+        "timed": false
+      }
+    ],
+    "binary": "/project/prebuilt/stream",
+    "expected_policy": "identical"
+  }
+}

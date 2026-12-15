@@ -1,0 +1,4 @@
+*.vhdx
+*.zip
+*.tar.gz
+.local-image-receipt.txt

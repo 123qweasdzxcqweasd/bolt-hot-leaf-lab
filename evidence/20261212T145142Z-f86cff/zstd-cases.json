@@ -1,0 +1,24 @@
+{
+  "zstd": {
+    "binary": "/project/build/zstd/zstd",
+    "train_args": [
+      "-q",
+      "-5",
+      "-c",
+      "/project/build/zstd/training.bin"
+    ],
+    "cases": [
+      {
+        "name": "zstd-generated-corpus",
+        "args": [
+          "-q",
+          "-5",
+          "-c",
+          "/project/build/zstd/evaluation.bin"
+        ],
+        "role": "real-application-generated-input"
+      }
+    ],
+    "expected_policy": "identical"
+  }
+}

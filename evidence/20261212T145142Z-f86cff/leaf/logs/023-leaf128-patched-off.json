@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/opt/bolt/bin/llvm-bolt",
+    "/results/20261212T145142Z-f86cff/leaf/leaf128/original",
+    "-o",
+    "/results/20261212T145142Z-f86cff/leaf/leaf128/patched-off",
+    "-data=/results/20261212T145142Z-f86cff/leaf/leaf128/training.fdata",
+    "-reorder-blocks=ext-tsp",
+    "-reorder-functions=cdsort",
+    "-split-functions",
+    "-split-all-cold",
+    "-split-eh",
+    "-dyno-stats",
+    "-verify-cfg",
+    "-no-threads"
+  ],
+  "returncode": 0,
+  "seconds": 0.021249993000004963
+}
