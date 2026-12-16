@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "suite": "all",
+  "quick": false,
+  "legacy_rounds": 15,
+  "legacy_warmups": 2,
+  "source": "a1bea3d306e80973f68a934d369bd18504a45841",
+  "start": "2026-12-16T11:53:20.997584+00:00",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "logical_cpu": 0,
+  "allowed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "runner": "77fbcd4e87d703b76d9eca5783ba633138173e738d05b24ab4dc4783d53adbd2",
+  "hashes": {
+    "/opt/bolt-upstream/bin/llvm-bolt": "9419ba04e41840f557c6da9f89e0667689200745bea69cac3896b13afa07ef46",
+    "/opt/bolt/bin/llvm-bolt": "9e3322059dd1b70855bafd2f0289a648cedf3dde9452c987ec500dcfa93d9fcd",
+    "/project/patches/hot-leaf-packing.patch": "eb8f87aefe167f2099765b81c6720c97e9fbf829513dfae5fe9d5a4ad8c01a84"
+  },
+  "marker": "NINE_OK",
+  "legacy_cases": [
+    "leaf128-eval",
+    "leaf560-eval",
+    "low-profile-eval",
+    "stream-64mb",
+    "wide80-eval",
+    "zstd-generated-corpus"
+  ],
+  "scale_cases": [
+    2048,
+    2304,
+    4096
+  ],
+  "scale_timed_rows": 324,
+  "end": "2026-12-16T11:57:30.906623+00:00"
+}

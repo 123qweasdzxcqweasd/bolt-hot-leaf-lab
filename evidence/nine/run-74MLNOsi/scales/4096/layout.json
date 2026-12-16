@@ -1,0 +1,30 @@
+{
+  "loops": 54687,
+  "original": "5ebbf55fef271358de9b91d5efcd862241fb06b7b59d11b6a1b72bbebc508ba1",
+  "profile": "809db9c4a86b5b79104c19d8b61c399d83a1f2a6f70a3694341c09dd24ae9086",
+  "output": "72a2b225fca205cb3b8f2df3981f4dddb12cb78f2e57be8dc843213f27d6c371",
+  "baseline": {
+    "sha256": "3d4540cbdb4a8842a6556f22e07210d401364f0f628c7d3eb91ec0894241ba9a",
+    "span": 294888,
+    "file_bytes": 6665840,
+    "text_sha": "8bedb93a4f565a6beb1813f91d209eee2401ec351e6cc0ac727a86278366d552",
+    "cross": 0
+  },
+  "off": {
+    "sha256": "c7f2725a656148aa5a08dfa3271a1c1bfb60341d9617ce7a3f4ed24a80e75dd0",
+    "span": 294888,
+    "file_bytes": 6665840,
+    "text_sha": "8bedb93a4f565a6beb1813f91d209eee2401ec351e6cc0ac727a86278366d552",
+    "cross": 0
+  },
+  "on": {
+    "sha256": "580482469137362259aa0733a0d370fca819882aabd430c6183dcac5d7387b9c",
+    "span": 229480,
+    "file_bytes": 6665856,
+    "text_sha": "d456a18db1a478331e0b772b5f9e8af3c1f457f00d125a94c44bce631a85a8dc",
+    "cross": 2046
+  },
+  "audit": "BOLT-INFO: hot-leaf-pack groups=1 packed=4092 eligible=4096 guaranteed-local-padding-saving=65408 cutoff=1000",
+  "packed": 4092,
+  "same_prior_text": true
+}

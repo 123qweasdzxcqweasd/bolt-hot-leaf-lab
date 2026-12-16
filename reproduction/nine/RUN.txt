@@ -1,0 +1,20 @@
+BOLT course project - nine workload reproduction
+Linux x86-64, Docker Engine, Bash, coreutils. Extract this directory into a writable path.
+Run from the extracted directory:
+  sudo bash ./run-nine.sh
+The launcher verifies the checksums and loads the local image if its tag is missing.
+The run uses no network. No host LLVM, Python, gcc, or original repository is required.
+First use can take several minutes. Keep the computer on AC power and otherwise idle.
+  sudo bash ./run-nine.sh --quick           # functionality only
+  sudo bash ./run-nine.sh --suite scales    # just the three additions
+  sudo bash ./run-nine.sh --suite legacy    # original six workloads
+All runs create a new results/run-... folder next to this file.
+NINE_OK means the full suite completed, QUICK_OK means a short check and PARTIAL_OK a subset.
+Inspect nine-status.json, legacy-results.csv, scale-summary.csv, scale-raw.csv,
+and scales/scale-results.json. Negative on_vs_baseline_pct means less elapsed time.
+Performance is hardware-dependent and is never used as a pass/fail condition.
+Original six: leaf128, leaf560, low-profile, wide80, stream-64mb, zstd-generated-corpus.
+Added sizes: 2048, 2304 and 4096. They use 3 batches x 12 paired blocks x 3 versions.
+This image uses the existing AI-assisted BOLT prototype. This is a reproduction supplement.
+Repository snapshot a1bea3d306e80973f68a934d369bd18504a45841
+LLVM revision 7f77fa55566f0b105a5c37e9356fb3bd99523dbd

@@ -1,0 +1,51 @@
+{
+  "status": "experiments-completed",
+  "scope": "hot-leaf-packing-prototype",
+  "optimization_implemented": true,
+  "ai_assisted": true,
+  "academic_originality_certified": false,
+  "suite": "all",
+  "cpu": 0,
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "rounds": 15,
+  "warmups": 2,
+  "source": {
+    "repository": "https://github.com/llvm/llvm-project.git",
+    "revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+    "commit_time": "2026-12-11T18:34:23Z",
+    "subject": "[mlir][linalg] Mask the insert_slice write with the slice sizes (#247262)",
+    "observed_date": "2026-12-12",
+    "target": "X86",
+    "build_type": "Release",
+    "assertions": true
+  },
+  "patch": {
+    "base_revision": "7f77fa55566f0b105a5c37e9356fb3bd99523dbd",
+    "patch_sha256": "eb8f87aefe167f2099765b81c6720c97e9fbf829513dfae5fe9d5a4ad8c01a84",
+    "bytes": 13013,
+    "new_option": "--pack-hot-leaf-functions",
+    "ai_assisted_design_and_implementation": true,
+    "academic_originality_certified": false
+  },
+  "tool_sha256": {
+    "upstream": "9419ba04e41840f557c6da9f89e0667689200745bea69cac3896b13afa07ef46",
+    "patched": "9e3322059dd1b70855bafd2f0289a648cedf3dde9452c987ec500dcfa93d9fcd"
+  }
+}
